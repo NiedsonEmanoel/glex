@@ -416,11 +416,13 @@
       /* O link de volta ao site principal só cabe quando o cabeçalho já tem
          folga de sobra — abaixo disso, o alternador de idioma é o que
          importa mais perto do menu. */
-      .link-discreto--recuo {
+      /* Seletor duplo: `.link-discreto` (mais abaixo) define display e, com a
+         mesma especificidade, venceria esta regra e estouraria o celular. */
+      .link-discreto.link-discreto--recuo {
         display: none;
       }
       @media (min-width: 1400px) {
-        .link-discreto--recuo {
+        .link-discreto.link-discreto--recuo {
           display: inline-flex;
         }
       }
@@ -1037,6 +1039,9 @@
         font-size: 10px;
         font-family: var(--font-sans);
       }
+      .barra-trilho {
+        fill: color-mix(in srgb, var(--color-foreground) 8%, transparent);
+      }
 
       /* ============================================================
          LISTAS INTELIGENTES
@@ -1418,6 +1423,7 @@
           <a href="#como-funciona"><span class="i18n-pt">Como funciona</span><span class="i18n-en" hidden>How it works</span></a>
           <a href="#o-que-estudar"><span class="i18n-pt">O que estudar</span><span class="i18n-en" hidden>What to study</span></a>
           <a href="#previsao"><span class="i18n-pt">Previsão</span><span class="i18n-en" hidden>Estimate</span></a>
+          <a href="#corte"><span class="i18n-pt">Corte</span><span class="i18n-en" hidden>Cutoff</span></a>
           <a href="#listas"><span class="i18n-pt">Listas</span><span class="i18n-en" hidden>Lists</span></a>
         </nav>
 
@@ -1450,18 +1456,18 @@
                 <span class="painel__pulso"><span class="i18n-pt">Seu perfil</span><span class="i18n-en" hidden>Your profile</span></span>
                 <span><span class="i18n-pt">exemplo</span><span class="i18n-en" hidden>example</span></span>
               </div>
-              <p class="painel__titulo"><span class="i18n-pt">Insuficiência cardíaca</span><span class="i18n-en" hidden>Heart failure</span></p>
+              <p class="painel__titulo"><span class="i18n-pt">Cardiologia</span><span class="i18n-en" hidden>Cardiology</span></p>
               <p class="painel__sub"><span class="i18n-pt">34 respostas · vista pela última vez há 41 dias</span><span class="i18n-en" hidden>34 answers · last seen 41 days ago</span></p>
               <dl class="medidores">
                 <div class="medidor">
-                  <dt class="medidor__rotulo"><span class="i18n-pt">O quanto você aprendeu</span><span class="i18n-en" hidden>How much you learned</span></dt>
+                  <dt class="medidor__rotulo"><span class="i18n-pt">Domínio: o quanto você aprendeu</span><span class="i18n-en" hidden>Mastery: how much you learned</span></dt>
                   <dd class="medidor__valor" data-count="89" data-suffix="%">89%</dd>
                   <dd class="medidor__trilho">
                     <span class="medidor__preenchimento medidor__preenchimento--tenue" style="width: 89%"></span>
                   </dd>
                 </div>
                 <div class="medidor">
-                  <dt class="medidor__rotulo"><span class="i18n-pt">O quanto deve lembrar hoje</span><span class="i18n-en" hidden>How much you likely remember today</span></dt>
+                  <dt class="medidor__rotulo"><span class="i18n-pt">Retenção: o quanto deve lembrar hoje</span><span class="i18n-en" hidden>Retention: how much you likely remember today</span></dt>
                   <dd class="medidor__valor" data-count="47" data-suffix="%">47%</dd>
                   <dd class="medidor__trilho">
                     <span class="medidor__preenchimento" style="width: 47%"></span>
@@ -1470,7 +1476,7 @@
               </dl>
               <div class="painel__rodape">
                 <span><span class="i18n-pt">Sugestão</span><span class="i18n-en" hidden>Suggestion</span></span>
-                <span><strong><span class="i18n-pt">revisar hoje</span><span class="i18n-en" hidden>review today</span></strong></span>
+                <span><strong><span class="i18n-pt">hora de revisar</span><span class="i18n-en" hidden>time to review</span></strong></span>
               </div>
             </div>
           </div>
@@ -1491,7 +1497,7 @@
             </div>
             <div class="cartao cartao--contorno reveal">
               <h3><span class="i18n-pt">Chute parece acerto</span><span class="i18n-en" hidden>A guess looks like a right answer</span></h3>
-              <p><span class="i18n-pt">Com cinco alternativas, uma em cada cinco respostas no chute sai certa.</span><span class="i18n-en" hidden>With five options, one in five blind guesses comes out right.</span></p>
+              <p><span class="i18n-pt">Com quatro alternativas, como no Enamed, uma em cada quatro respostas no chute sai certa.</span><span class="i18n-en" hidden>With four options, as in Enamed, one in four blind guesses comes out right.</span></p>
             </div>
             <div class="cartao cartao--contorno reveal">
               <h3><span class="i18n-pt">Poucas questões dizem pouco</span><span class="i18n-en" hidden>A few questions say little</span></h3>
@@ -1511,7 +1517,7 @@
             <div class="cartao-brilho-hover" aria-hidden="true"></div>
             <ol class="diagrama">
               <li class="diagrama__item">
-                <div class="diagrama__no"><strong><span class="i18n-pt">Você responde</span><span class="i18n-en" hidden>You answer</span></strong><span><span class="i18n-pt">uma questão ou um cartão</span><span class="i18n-en" hidden>a question or a card</span></span></div>
+                <div class="diagrama__no"><strong><span class="i18n-pt">Você responde</span><span class="i18n-en" hidden>You answer</span></strong><span><span class="i18n-pt">uma questão, no treino ou no simulado</span><span class="i18n-en" hidden>a question, in practice or in a mock exam</span></span></div>
                 <span class="diagrama__elo" aria-hidden="true"></span>
               </li>
               <li class="diagrama__item">
@@ -1539,15 +1545,15 @@
           <div class="grade grade--3" style="margin-top: 3.5rem">
             <div class="cartao cartao--contorno reveal">
               <h3><span class="i18n-pt">Quanto tempo levou</span><span class="i18n-en" hidden>How long you took</span></h3>
-              <p><span class="i18n-pt">Responder na hora é diferente de pensar quatro minutos.</span><span class="i18n-en" hidden>Answering at once is different from thinking for four minutes.</span></p>
+              <p><span class="i18n-pt">Um acerto seguro entre 5 e 45 segundos, sem trocar de alternativa, empurra a próxima revisão para mais longe.</span><span class="i18n-en" hidden>A confident right answer in 5 to 45 seconds, without switching options, pushes the next review further out.</span></p>
             </div>
             <div class="cartao cartao--contorno reveal">
               <h3><span class="i18n-pt">Se mudou de ideia</span><span class="i18n-en" hidden>Whether you changed your mind</span></h3>
-              <p><span class="i18n-pt">Trocar de alternativa várias vezes indica dúvida.</span><span class="i18n-en" hidden>Switching options several times points to doubt.</span></p>
+              <p><span class="i18n-pt">Acertar depois de trocar de alternativa duas vezes conta como acerto difícil, e a questão volta mais cedo.</span><span class="i18n-en" hidden>Getting it right after switching options twice counts as a hard answer, and the question comes back sooner.</span></p>
             </div>
             <div class="cartao cartao--contorno reveal">
-              <h3><span class="i18n-pt">Se pediu ajuda ou pulou</span><span class="i18n-en" hidden>Whether you asked for help or skipped</span></h3>
-              <p><span class="i18n-pt">Mostra onde você está travando.</span><span class="i18n-en" hidden>It shows where you're getting stuck.</span></p>
+              <h3><span class="i18n-pt">Se marcou dúvida ou chute</span><span class="i18n-en" hidden>Whether you marked doubt or a guess</span></h3>
+              <p><span class="i18n-pt">Acerto no chute volta como se fosse erro. Com dúvida, volta antes de um acerto seguro.</span><span class="i18n-en" hidden>A lucky guess comes back as if it were wrong. With doubt, it comes back before a confident answer.</span></p>
             </div>
           </div>
         </div>
@@ -1566,15 +1572,15 @@
             </div>
             <div class="cartao cartao--contorno reveal">
               <h3><span class="i18n-pt">Dá para melhorar muito?</span><span class="i18n-en" hidden>Is there much to gain?</span></h3>
-              <p><span class="i18n-pt">Onde você já tem uma base, o avanço vem mais fácil.</span><span class="i18n-en" hidden>Where you already have a base, progress comes more easily.</span></p>
+              <p><span class="i18n-pt">Pesa a distância até o top 10% do Brasil e se você já tem base para subir rápido.</span><span class="i18n-en" hidden>It weighs the gap to Brazil&#8217;s top 10% and whether you already have a base to climb fast.</span></p>
             </div>
             <div class="cartao cartao--contorno reveal">
               <h3><span class="i18n-pt">Cai muito na prova?</span><span class="i18n-en" hidden>Does the exam ask it often?</span></h3>
-              <p><span class="i18n-pt">Assunto que aparece mais pesa mais.</span><span class="i18n-en" hidden>Topics that show up more count for more.</span></p>
+              <p><span class="i18n-pt">Tema que aparece mais nas provas do Enamed pesa mais.</span><span class="i18n-en" hidden>Topics that show up more in Enamed exams count for more.</span></p>
             </div>
             <div class="cartao cartao--contorno reveal">
               <h3><span class="i18n-pt">Ajuda em outros assuntos?</span><span class="i18n-en" hidden>Does it help with other topics?</span></h3>
-              <p><span class="i18n-pt">Alguns servem de base para os vizinhos.</span><span class="i18n-en" hidden>Some are the groundwork for their neighbors.</span></p>
+              <p><span class="i18n-pt">Vários temas fracos na mesma área apontam falta de base, e reforçar a base rende em todos eles.</span><span class="i18n-en" hidden>Several weak topics in the same area point to a missing foundation, and shoring it up pays off in all of them.</span></p>
             </div>
             <div class="cartao cartao--contorno reveal">
               <h3><span class="i18n-pt">Quanto tempo você tem?</span><span class="i18n-en" hidden>How much time do you have?</span></h3>
@@ -1592,28 +1598,51 @@
           <div class="cabecalho-secao reveal">
             <p class="eyebrow"><span class="i18n-pt">Previsão de nota</span><span class="i18n-en" hidden>Score estimate</span></p>
             <h2 id="titulo-previsao"><span class="i18n-pt">Se a prova fosse hoje</span><span class="i18n-en" hidden>If the exam were today</span></h2>
-            <p class="lead"><span class="i18n-pt">O GLEX monta uma simulação com a proporção de assuntos das provas anteriores e estima uma faixa de nota.</span><span class="i18n-en" hidden>GLEX builds a simulation with the same mix of topics as past exams and estimates a score range.</span></p>
+            <p class="lead"><span class="i18n-pt">A nota sai da TRI que o Inep usa no Enamed, com os parâmetros oficiais de cada questão. Conta a primeira resposta, como na prova.</span><span class="i18n-en" hidden>The score comes from the item response theory Inep uses for Enamed, with each question&#8217;s official parameters. Your first answer counts, as on the exam.</span></p>
           </div>
           <div class="moldura reveal" style="margin-top: 3.5rem" data-brilho>
             <div class="cartao-profundidade painel">
               <div class="cartao-brilho-hover" aria-hidden="true"></div>
               <div class="painel__topo">
-                <span class="painel__pulso"><span class="i18n-pt">Simulação</span><span class="i18n-en" hidden>Simulation</span></span>
+                <span class="painel__pulso"><span class="i18n-pt">Nota pela TRI</span><span class="i18n-en" hidden>IRT score</span></span>
                 <span><span class="i18n-pt">exemplo</span><span class="i18n-en" hidden>example</span></span>
               </div>
               <div class="numeros numeros--painel" style="margin-top: 1.5rem">
                 <div class="numero">
-                  <span class="numero__valor"><span class="i18n-pt">61 a 75%</span><span class="i18n-en" hidden>61 to 75%</span></span>
-                  <span class="numero__rotulo"><span class="i18n-pt">sua nota deve ficar nesta faixa</span><span class="i18n-en" hidden>your score should land in this range</span></span>
+                  <span class="numero__valor"><span class="i18n-pt">64,3 a 71,9</span><span class="i18n-en" hidden>64.3 to 71.9</span></span>
+                  <span class="numero__rotulo"><span class="i18n-pt">faixa provável da sua nota, na escala do Enamed</span><span class="i18n-en" hidden>likely range of your score, on the Enamed scale</span></span>
                 </div>
                 <div class="numero">
                   <span class="numero__valor">72%</span>
-                  <span class="numero__rotulo"><span class="i18n-pt">da prova é sobre assuntos que você já praticou</span><span class="i18n-en" hidden>of the exam covers topics you've practiced</span></span>
+                  <span class="numero__rotulo"><span class="i18n-pt">do conteúdo da prova já avaliado nas suas respostas</span><span class="i18n-en" hidden>of the exam&#8217;s content already covered by your answers</span></span>
                 </div>
               </div>
               <div class="painel__rodape">
-                <span><span class="i18n-pt">É uma estimativa, sem garantia de resultado. Ela melhora conforme você pratica.</span><span class="i18n-en" hidden>It's an estimate, with no guarantee of the result. It improves as you practice.</span></span>
+                <span><span class="i18n-pt">É uma estimativa, sem garantia de resultado. A faixa estreita a cada questão nova.</span><span class="i18n-en" hidden>It&#8217;s an estimate, with no guarantee of the result. The range narrows with every new question.</span></span>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="secao" id="corte" aria-labelledby="titulo-corte">
+        <div class="shell">
+          <div class="cabecalho-secao reveal">
+            <p class="eyebrow"><span class="i18n-pt">Até a nota de corte</span><span class="i18n-en" hidden>Up to the cutoff</span></p>
+            <h2 id="titulo-corte"><span class="i18n-pt">Quanto falta e por onde ir</span><span class="i18n-en" hidden>How far you are and where to go</span></h2>
+            <p class="lead"><span class="i18n-pt">Escolha o programa de residência. O GLEX compara a sua nota com o corte do Enare e transforma a distância em acertos a mais na prova.</span><span class="i18n-en" hidden>Pick the residency program. GLEX compares your score with the Enare cutoff and turns the gap into extra right answers on the exam.</span></p>
+          </div>
+          <div class="grade grade--3" style="margin-top: 3.5rem">
+            <div class="cartao cartao--contorno reveal">
+              <h3><span class="i18n-pt">Quantos acertos faltam</span><span class="i18n-en" hidden>How many right answers you need</span></h3>
+              <p><span class="i18n-pt">Os pontos que faltam viram questões. Perto da sua nota, cada acerto a mais vale entre 1 e 2 pontos.</span><span class="i18n-en" hidden>The missing points become questions. Near your score, each extra right answer is worth between 1 and 2 points.</span></p>
+            </div>
+            <div class="cartao cartao--contorno reveal">
+              <h3><span class="i18n-pt">Por onde começar</span><span class="i18n-en" hidden>Where to start</span></h3>
+              <p><span class="i18n-pt">Os temas vêm na ordem de quantos acertos cada um pode devolver, com quantas questões treinar em cada.</span><span class="i18n-en" hidden>Topics come in order of how many right answers each can give back, with how many questions to practice in each.</span></p>
+            </div>
+            <div class="cartao cartao--contorno reveal">
+              <h3><span class="i18n-pt">Se o ritmo fecha a conta</span><span class="i18n-en" hidden>Whether your pace adds up</span></h3>
+              <p><span class="i18n-pt">Com a data da prova, ele diz quantas questões por dia cabem no plano. Com poucas respostas, diz que ainda não sabe.</span><span class="i18n-en" hidden>With the exam date, it tells you how many questions a day fit the plan. With few answers, it says it can&#8217;t tell yet.</span></p>
             </div>
           </div>
         </div>
@@ -1636,7 +1665,7 @@
             </div>
             <div class="cartao cartao--contorno reveal">
               <h3><span class="i18n-pt">As que mais valem agora</span><span class="i18n-en" hidden>The most useful ones right now</span></h3>
-              <p><span class="i18n-pt">Escolhidas para o tempo que você tem.</span><span class="i18n-en" hidden>Chosen for the time you have.</span></p>
+              <p><span class="i18n-pt">Dos três temas que mais rendem para a sua nota agora.</span><span class="i18n-en" hidden>From the three topics that pay off most for your score right now.</span></p>
             </div>
           </div>
         </div>
@@ -1646,7 +1675,7 @@
           <div class="cabecalho-secao reveal">
             <p class="eyebrow"><span class="i18n-pt">Sua memória</span><span class="i18n-en" hidden>Your memory</span></p>
             <h2 id="titulo-memoria"><span class="i18n-pt">Veja o que está ficando para trás</span><span class="i18n-en" hidden>See what's slipping behind</span></h2>
-            <p class="lead"><span class="i18n-pt">Os gráficos mostram quando revisar e em quais áreas você está mais firme.</span><span class="i18n-en" hidden>The charts show when to review and which areas you're strongest in.</span></p>
+            <p class="lead"><span class="i18n-pt">Os gráficos mostram o que acontece com o que você acertou se parar de estudar hoje, e em quais áreas você está mais firme.</span><span class="i18n-en" hidden>The charts show what happens to what you got right if you stop studying today, and which areas you&#8217;re strongest in.</span></p>
           </div>
           <div class="grade grade--2 grade--topo" style="margin-top: 3.5rem">
             <div class="cartao cartao-profundidade-suave reveal" data-brilho>
@@ -1657,20 +1686,19 @@
                 <svg
                   viewBox="0 0 320 150"
                   role="img"
-                  aria-label="Gráfico da memória caindo ao longo de 30 dias até passar do ponto de revisão, perto da metade do período."
-                  data-label-pt="Gráfico da memória caindo ao longo de 30 dias até passar do ponto de revisão, perto da metade do período."
-                  data-label-en="Chart of memory fading over 30 days, passing the review point about halfway through."
+                  aria-label="Gráfico da média do que você lembra caindo de 98% para 81% em 30 dias sem estudar, cruzando a linha de 90% perto do décimo dia."
+                  data-label-pt="Gráfico da média do que você lembra caindo de 98% para 81% em 30 dias sem estudar, cruzando a linha de 90% perto do décimo dia."
+                  data-label-en="Chart of the average you remember falling from 98% to 81% over 30 days without studying, crossing the 90% line around day ten."
                 >
-                  <line class="traco-grade" x1="28" y1="12" x2="308" y2="12" />
-                  <line class="traco-grade" x1="28" y1="56" x2="308" y2="56" />
-                  <line class="traco-grade" x1="28" y1="100" x2="308" y2="100" />
-                  <line class="traco-grade" x1="28" y1="128" x2="308" y2="128" />
-                  <!-- Limiar de revisão -->
+                  <line class="traco-grade" x1="34" y1="12" x2="308" y2="12" />
+                  <line class="traco-grade" x1="34" y1="89" x2="308" y2="89" />
+                  <line class="traco-grade" x1="34" y1="128" x2="308" y2="128" />
+                  <!-- Ponto de revisão do FSRS: 90% -->
                   <line
-                    x1="28"
-                    y1="86"
+                    x1="34"
+                    y1="51"
                     x2="308"
-                    y2="86"
+                    y2="51"
                     stroke="currentColor"
                     stroke-width="1"
                     stroke-dasharray="3 4"
@@ -1680,23 +1708,23 @@
                     id="linha-retencao"
                     class="traco-serie"
                     data-desenho
-                    d="M28 20 C 70 26, 96 42, 124 62 S 190 104, 232 116 S 288 126, 308 128"
+                    d="M34 20 C 62 30, 92 43, 125 51 S 228 76, 308 86"
                   />
-                  <circle cx="28" cy="20" r="4" fill="var(--color-brand-600)" />
-                  <!-- Ponto de cruzamento do limiar: (162, 86) está SOBRE a
-                       curva (t≈0,4 do segundo segmento), não perto dela. -->
-                  <circle cx="162" cy="86" r="4" fill="var(--color-brand-600)" />
-                  <text class="traco-eixo" x="0" y="24">100%</text>
-                  <text class="traco-eixo" x="0" y="90">60%</text>
-                  <text class="traco-eixo" x="0" y="132">20%</text>
-                  <text class="traco-eixo" x="28" y="146">
+                  <circle cx="34" cy="20" r="4" fill="var(--color-brand-600)" />
+                  <!-- (125, 51) está SOBRE a curva: fim do primeiro segmento. -->
+                  <circle cx="125" cy="51" r="4" fill="var(--color-brand-600)" />
+                  <text class="traco-eixo" x="0" y="16">100%</text>
+                  <text class="traco-eixo" x="0" y="55">90%</text>
+                  <text class="traco-eixo" x="0" y="93">80%</text>
+                  <text class="traco-eixo" x="0" y="132">70%</text>
+                  <text class="traco-eixo" x="34" y="146">
                     <tspan class="i18n-pt">hoje</tspan><tspan class="i18n-en" hidden>today</tspan>
                   </text>
                   <text class="traco-eixo" x="270" y="146">
                     <tspan class="i18n-pt">30 dias</tspan><tspan class="i18n-en" hidden>30 days</tspan>
                   </text>
                 </svg>
-                <figcaption class="figura__legenda"><span class="i18n-pt">A chance de lembrar cai com o tempo. Quando chega à linha pontilhada, é hora de revisar.</span><span class="i18n-en" hidden>The chance of remembering drops over time. When it reaches the dotted line, it's time to review.</span></figcaption>
+                <figcaption class="figura__legenda"><span class="i18n-pt">A média do que você lembra cai se você parar. Cada questão volta para revisão quando a chance de lembrar dela chega a 90%, a linha pontilhada.</span><span class="i18n-en" hidden>The average you remember drops if you stop. Each question comes back for review when your chance of remembering it reaches 90%, the dotted line.</span></figcaption>
               </figure>
             </div>
             <div class="cartao cartao-profundidade-suave reveal" data-brilho>
@@ -1705,67 +1733,40 @@
                 <svg
                   viewBox="0 0 320 150"
                   role="img"
-                  aria-label="Gráfico com seis áreas, mostrando o quanto o estudante lembra de cada uma."
-                  data-label-pt="Gráfico com seis áreas, mostrando o quanto o estudante lembra de cada uma."
-                  data-label-en="Chart with six areas, showing how much the student remembers in each."
+                  aria-label="Gráfico de barras com as sete áreas do Enamed, mostrando o quanto o estudante deve lembrar hoje de cada uma."
+                  data-label-pt="Gráfico de barras com as sete áreas do Enamed, mostrando o quanto o estudante deve lembrar hoje de cada uma."
+                  data-label-en="Bar chart with the seven Enamed areas, showing how much the student likely remembers today in each."
                 >
-                  <g transform="translate(160 75)">
-                    <polygon
-                      class="traco-grade"
-                      fill="none"
-                      points="0,-62 54,-31 54,31 0,62 -54,31 -54,-31"
-                    />
-                    <polygon
-                      class="traco-grade"
-                      fill="none"
-                      points="0,-41 36,-21 36,21 0,41 -36,21 -36,-21"
-                    />
-                    <polygon
-                      class="traco-grade"
-                      fill="none"
-                      points="0,-21 18,-10 18,10 0,21 -18,10 -18,-10"
-                    />
-                    <line class="traco-grade" x1="0" y1="0" x2="0" y2="-62" />
-                    <line class="traco-grade" x1="0" y1="0" x2="54" y2="-31" />
-                    <line class="traco-grade" x1="0" y1="0" x2="54" y2="31" />
-                    <line class="traco-grade" x1="0" y1="0" x2="0" y2="62" />
-                    <line class="traco-grade" x1="0" y1="0" x2="-54" y2="31" />
-                    <line class="traco-grade" x1="0" y1="0" x2="-54" y2="-31" />
-                    <polygon
-                      points="0,-52 43,-25 32,18 0,38 -46,26 -34,-19"
-                      fill="color-mix(in srgb, var(--color-brand-600) 18%, transparent)"
-                      stroke="var(--color-brand-600)"
-                      stroke-width="2"
-                      stroke-linejoin="round"
-                    />
-                  </g>
-                  <!-- Cada rótulo sai do vértice correspondente do hexágono
-                       (centro 160,75), deslocado 54 em x e 31 em y. -->
-                  <text class="traco-eixo" x="160" y="6" text-anchor="middle">
-                    <tspan class="i18n-pt">Clínica</tspan
-                    ><tspan class="i18n-en" hidden>Internal Med</tspan>
-                  </text>
-                  <text class="traco-eixo" x="222" y="41">
-                    <tspan class="i18n-pt">Cirurgia</tspan
-                    ><tspan class="i18n-en" hidden>Surgery</tspan>
-                  </text>
-                  <text class="traco-eixo" x="222" y="112">
-                    <tspan class="i18n-pt">GO</tspan><tspan class="i18n-en" hidden>OB-GYN</tspan>
-                  </text>
-                  <text class="traco-eixo" x="160" y="149" text-anchor="middle">
-                    <tspan class="i18n-pt">Pediatria</tspan
-                    ><tspan class="i18n-en" hidden>Pediatrics</tspan>
-                  </text>
-                  <text class="traco-eixo" x="98" y="112" text-anchor="end">
-                    <tspan class="i18n-pt">Preventiva</tspan
-                    ><tspan class="i18n-en" hidden>Preventive</tspan>
-                  </text>
-                  <text class="traco-eixo" x="98" y="41" text-anchor="end">
-                    <tspan class="i18n-pt">Farmaco</tspan
-                    ><tspan class="i18n-en" hidden>Pharma</tspan>
-                  </text>
+                  <text class="traco-eixo" x="120" y="17" text-anchor="end"><tspan class="i18n-pt">Clínica Médica</tspan><tspan class="i18n-en" hidden>Internal Medicine</tspan></text>
+                  <rect x="128" y="9" width="168" height="10" rx="3" class="barra-trilho" />
+                  <rect x="128" y="9" width="124.3" height="10" rx="3" fill="var(--color-brand-600)" />
+                  <text class="traco-eixo" x="256.3" y="17">74%</text>
+                  <text class="traco-eixo" x="120" y="36" text-anchor="end"><tspan class="i18n-pt">Pediatria</tspan><tspan class="i18n-en" hidden>Pediatrics</tspan></text>
+                  <rect x="128" y="28" width="168" height="10" rx="3" class="barra-trilho" />
+                  <rect x="128" y="28" width="110.9" height="10" rx="3" fill="var(--color-brand-600)" />
+                  <text class="traco-eixo" x="242.9" y="36">66%</text>
+                  <text class="traco-eixo" x="120" y="55" text-anchor="end"><tspan class="i18n-pt">Cirurgia Geral</tspan><tspan class="i18n-en" hidden>General Surgery</tspan></text>
+                  <rect x="128" y="47" width="168" height="10" rx="3" class="barra-trilho" />
+                  <rect x="128" y="47" width="97.4" height="10" rx="3" fill="var(--color-brand-600)" />
+                  <text class="traco-eixo" x="229.4" y="55">58%</text>
+                  <text class="traco-eixo" x="120" y="74" text-anchor="end"><tspan class="i18n-pt">Ginecologia e Obstetrícia</tspan><tspan class="i18n-en" hidden>OB-GYN</tspan></text>
+                  <rect x="128" y="66" width="168" height="10" rx="3" class="barra-trilho" />
+                  <rect x="128" y="66" width="119.3" height="10" rx="3" fill="var(--color-brand-600)" />
+                  <text class="traco-eixo" x="251.3" y="74">71%</text>
+                  <text class="traco-eixo" x="120" y="93" text-anchor="end"><tspan class="i18n-pt">Medicina de Família</tspan><tspan class="i18n-en" hidden>Family Medicine</tspan></text>
+                  <rect x="128" y="85" width="168" height="10" rx="3" class="barra-trilho" />
+                  <rect x="128" y="85" width="132.7" height="10" rx="3" fill="var(--color-brand-600)" />
+                  <text class="traco-eixo" x="264.7" y="93">79%</text>
+                  <text class="traco-eixo" x="120" y="112" text-anchor="end"><tspan class="i18n-pt">Saúde Coletiva</tspan><tspan class="i18n-en" hidden>Public Health</tspan></text>
+                  <rect x="128" y="104" width="168" height="10" rx="3" class="barra-trilho" />
+                  <rect x="128" y="104" width="104.2" height="10" rx="3" fill="var(--color-brand-600)" />
+                  <text class="traco-eixo" x="236.2" y="112">62%</text>
+                  <text class="traco-eixo" x="120" y="131" text-anchor="end"><tspan class="i18n-pt">Saúde Mental</tspan><tspan class="i18n-en" hidden>Mental Health</tspan></text>
+                  <rect x="128" y="123" width="168" height="10" rx="3" class="barra-trilho" />
+                  <rect x="128" y="123" width="115.9" height="10" rx="3" fill="var(--color-brand-600)" />
+                  <text class="traco-eixo" x="247.9" y="131">69%</text>
                 </svg>
-                <figcaption class="figura__legenda"><span class="i18n-pt">O quanto você lembra em cada grande área. Quanto mais longe do centro, melhor.</span><span class="i18n-en" hidden>How much you remember in each major area. The farther from the center, the better.</span></figcaption>
+                <figcaption class="figura__legenda"><span class="i18n-pt">O quanto você deve lembrar hoje em cada uma das sete áreas do Enamed.</span><span class="i18n-en" hidden>How much you likely remember today in each of the seven Enamed areas.</span></figcaption>
               </figure>
             </div>
           </div>
@@ -1825,11 +1826,13 @@
           document.documentElement.setAttribute('data-lang', idioma)
           document.documentElement.setAttribute('lang', idioma === 'en' ? 'en' : 'pt-BR')
 
+          // toggleAttribute, e não `el.hidden`: os <tspan> dos gráficos são SVG,
+          // onde a propriedade `hidden` não existe e só o atributo esconde.
           document.querySelectorAll('.i18n-pt').forEach(function (el) {
-            el.hidden = idioma !== 'pt'
+            el.toggleAttribute('hidden', idioma !== 'pt')
           })
           document.querySelectorAll('.i18n-en').forEach(function (el) {
-            el.hidden = idioma !== 'en'
+            el.toggleAttribute('hidden', idioma !== 'en')
           })
 
           // Rótulos de SVG (aria-label não aceita filho, então vive em atributo).
