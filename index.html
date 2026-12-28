@@ -9,26 +9,22 @@
     <title>Powered by GLEX™ · Gliamed Learning Experience Engine</title>
     <meta
       name="description"
-      content="GLEX é o motor de aprendizagem do Gliamed. Ele acompanha o que você domina, calcula o que você está esquecendo e escolhe o que estudar agora, sempre com o motivo em cima da mesa."
+      content="O GLEX acompanha o seu estudo no Lister: o que você sabe, o que está esquecendo e o que vale estudar agora."
     />
 
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Gliamed" />
+    <meta property="og:site_name" content="Lister" />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:title" content="Powered by GLEX™ · Gliamed Learning Experience Engine" />
     <meta
       property="og:description"
-      content="Bayesian Knowledge Tracing, FSRS e um gêmeo digital do estudante montado a cada leitura. Determinístico, explicável, sem IA generativa no meio do caminho."
+      content="O GLEX acompanha o seu estudo no Lister: o que você sabe, o que está esquecendo e o que vale estudar agora."
     />
-    <meta property="og:image" content="https://glia.med.br/icone-512.png" />
+    <meta property="og:image" content="https://lister.glia.med.br/img/lister-180.png" />
     <meta name="twitter:card" content="summary" />
 
-    <!-- Favicon: a mesma estrela de 4 pontas da marca (LogoMark de
-         frontend/src/components/ui/Icons.tsx), no laranja do app. -->
-    <link
-      rel="icon"
-      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 48 48%22><path fill=%22%23b15f2c%22 d=%22M24 2c2.2 13.8 7.9 19.6 22 22-14.1 2.4-19.8 8.2-22 22-2.2-13.8-7.9-19.6-22-22 14.1-2.4 19.8-8.2 22-22Z%22/></svg>"
-    />
+    <!-- Logo do Lister (lister/img/lister-64.png), embutido: favicon e cabeçalho. -->
+    <link rel="icon" type="image/png" href="data:image/png;base64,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" />
 
     <!-- ÚNICA requisição externa da página: a tipografia da marca (Onest), a
          mesma de frontend/index.html. Se a rede falhar ou a página for aberta
@@ -379,10 +375,10 @@
         letter-spacing: -0.02em;
         color: var(--color-foreground);
       }
-      .marca svg {
-        width: 1.15rem;
-        height: 1.15rem;
-        color: var(--color-brand-500);
+      .marca img {
+        width: 1.75rem;
+        height: 1.75rem;
+        border-radius: 999px;
       }
       .marca__divisor {
         width: 1px;
@@ -961,7 +957,7 @@
       }
 
       /* ============================================================
-         DEFINIÇÕES (IA explicável, tecnologia)
+         DEFINIÇÕES
          ============================================================ */
       .definicoes {
         display: grid;
@@ -1130,6 +1126,11 @@
         font-size: 0.75rem;
         color: var(--color-subtle);
         text-align: right;
+      }
+      .diagrama__no strong span {
+        font-size: inherit;
+        color: inherit;
+        text-align: left;
       }
       /* Num celular estreito os dois textos não cabem lado a lado sem virar
          duas colunas de uma palavra cada, então empilham. */
@@ -1405,43 +1406,19 @@
 
     <header class="topo">
       <div class="shell topo__linha">
-        <a class="marca" href="https://glia.med.br/">
-          <svg viewBox="0 0 48 48" fill="currentColor" aria-hidden="true">
-            <path
-              d="M24 2c2.2 13.8 7.9 19.6 22 22-14.1 2.4-19.8 8.2-22 22-2.2-13.8-7.9-19.6-22-22 14.1-2.4 19.8-8.2 22-22Z"
-            />
-          </svg>
-          Gliamed
+        <a class="marca" href="https://lister.glia.med.br/">
+          <img src="data:image/png;base64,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" width="28" height="28" alt="" />
+          Lister
           <span class="marca__divisor" aria-hidden="true"></span>
           <span class="marca__produto">GLEX™</span>
         </a>
 
         <nav class="topo__nav" aria-label="Seções desta página">
-          <a href="#problema">
-            <span class="i18n-pt">O problema</span><span class="i18n-en" hidden>The problem</span>
-          </a>
-          <a href="#tempo-real">
-            <span class="i18n-pt">Tempo real</span><span class="i18n-en" hidden>Real time</span>
-          </a>
-          <a href="#gemeo">
-            <span class="i18n-pt">Student Twin</span><span class="i18n-en" hidden>Your twin</span>
-          </a>
-          <a href="#diferente">
-            <span class="i18n-pt">Diferença</span><span class="i18n-en" hidden>Why different</span>
-          </a>
-          <a href="#recomendacoes">
-            <span class="i18n-pt">Recomendações</span
-            ><span class="i18n-en" hidden>Recommendations</span>
-          </a>
-          <a href="#previsao">
-            <span class="i18n-pt">Previsão</span><span class="i18n-en" hidden>Prediction</span>
-          </a>
-          <a href="#arquitetura">
-            <span class="i18n-pt">Arquitetura</span><span class="i18n-en" hidden>Architecture</span>
-          </a>
-          <a href="#glossario">
-            <span class="i18n-pt">Glossário</span><span class="i18n-en" hidden>Glossary</span>
-          </a>
+          <a href="#problema"><span class="i18n-pt">O problema</span><span class="i18n-en" hidden>The problem</span></a>
+          <a href="#como-funciona"><span class="i18n-pt">Como funciona</span><span class="i18n-en" hidden>How it works</span></a>
+          <a href="#o-que-estudar"><span class="i18n-pt">O que estudar</span><span class="i18n-en" hidden>What to study</span></a>
+          <a href="#previsao"><span class="i18n-pt">Previsão</span><span class="i18n-en" hidden>Estimate</span></a>
+          <a href="#listas"><span class="i18n-pt">Listas</span><span class="i18n-en" hidden>Lists</span></a>
         </nav>
 
         <div style="display: flex; align-items: center; gap: 0.625rem">
@@ -1449,1745 +1426,228 @@
             <button type="button" id="lang-pt" aria-pressed="true">PT</button>
             <button type="button" id="lang-en" aria-pressed="false">EN</button>
           </div>
-          <a class="link-discreto link-discreto--recuo" href="https://glia.med.br/">glia.med.br</a>
+          <a class="link-discreto link-discreto--recuo" href="https://lister.glia.med.br/">lister.glia.med.br</a>
         </div>
       </div>
     </header>
 
     <main id="conteudo">
-      <!-- ===================== HERO ===================== -->
       <section class="hero" aria-labelledby="titulo-hero">
-        <!-- Atmosfera só aqui: é o momento de destaque da página, não uma
-             textura que se repete por 5.000px de scroll. -->
         <div class="bg-grid-gliamed" aria-hidden="true"></div>
         <div class="film-grain" aria-hidden="true"></div>
 
         <div class="shell hero__conteudo">
           <div class="hero__texto">
-            <p class="eyebrow eyebrow--marca reveal">
-              <span class="i18n-pt">GLEX · Gliamed Learning Experience Engine</span>
-              <span class="i18n-en" hidden>GLEX · Gliamed Learning Experience Engine</span>
-            </p>
-
-            <h1 id="titulo-hero" class="texto-prata reveal" style="--atraso: 80ms">
-              <span class="i18n-pt"
-                >Cada resposta muda o que você deveria estudar
-                <span class="texto-prata-acento">depois</span>.</span
-              >
-              <span class="i18n-en" hidden
-                >Every answer changes what you should study
-                <span class="texto-prata-acento">next</span>.</span
-              >
-            </h1>
-
-            <p class="lead reveal" style="--atraso: 180ms">
-              <span class="i18n-pt">
-                Existe um motor proprietário por trás de cada recomendação do Gliamed. Ele lê cada
-                questão que você responde e atualiza, em tempo real, a sua
-                <strong>identidade de conhecimento</strong>: o retrato exato do que você domina, do
-                que está esquecendo e do que fazer a seguir.
-              </span>
-              <span class="i18n-en" hidden>
-                A proprietary engine sits behind every Gliamed recommendation. It reads every
-                question you answer and updates, in real time, your
-                <strong>knowledge identity</strong>: the exact picture of what you master, what
-                you're forgetting, and what to do next.
-              </span>
-            </p>
-
-            <ul class="hero__marcadores reveal" style="--atraso: 260ms">
-              <li>
-                <span class="i18n-pt">Atualiza seu modelo a cada resposta, não uma vez por semana</span
-                ><span class="i18n-en" hidden
-                  >Updates your model with every answer, not once a week</span
-                >
-              </li>
-              <li>
-                <span class="i18n-pt">Toda recomendação chega com o motivo escrito</span
-                ><span class="i18n-en" hidden>Every recommendation ships with its reasoning</span>
-              </li>
-              <li>
-                <span class="i18n-pt">Zero texto inventado por IA generativa</span
-                ><span class="i18n-en" hidden>Zero text invented by generative AI</span>
-              </li>
-            </ul>
-
-            <p class="nota reveal" style="--atraso: 320ms">
-              <span class="i18n-pt">
-                O mesmo motor roda no site e no aplicativo, pela mesma API. Os dois leem os mesmos
-                campos e mostram os mesmos números.
-              </span>
-              <span class="i18n-en" hidden>
-                The same engine runs on the website and the app, through the same API. Both read
-                the same fields and show the same numbers.
-              </span>
-            </p>
+            <p class="eyebrow eyebrow--marca reveal">GLEX · Gliamed Learning Experience Engine</p>
+            <h1 id="titulo-hero" class="texto-prata reveal" style="--atraso: 80ms"><span class="i18n-pt">Cada resposta muda o que você deveria estudar <span class="texto-prata-acento">depois</span>.</span><span class="i18n-en" hidden>Every answer changes what you should study <span class="texto-prata-acento">next</span>.</span></h1>
+            <p class="lead reveal" style="--atraso: 180ms"><span class="i18n-pt">O GLEX é a parte do Lister que acompanha o seu estudo. Ele percebe <strong>o que você já sabe e o que está esquecendo</strong>, e sugere o que estudar agora.</span><span class="i18n-en" hidden>GLEX is the part of Lister that follows your studying. It notices <strong>what you already know and what you're forgetting</strong>, and suggests what to study now.</span></p>
           </div>
 
-          <!-- Mockup: o gêmeo digital como o produto realmente o expõe. -->
           <div class="moldura reveal" style="--atraso: 220ms" data-brilho>
             <div class="cartao-profundidade-suave painel">
               <div class="cartao-brilho-hover" aria-hidden="true"></div>
-
               <div class="painel__topo">
-                <span class="painel__pulso">Digital Student Twin</span>
-                <span
-                  ><span class="i18n-pt">gerado agora</span
-                  ><span class="i18n-en" hidden>generated now</span></span
-                >
+                <span class="painel__pulso"><span class="i18n-pt">Seu perfil</span><span class="i18n-en" hidden>Your profile</span></span>
+                <span><span class="i18n-pt">exemplo</span><span class="i18n-en" hidden>example</span></span>
               </div>
-              <p class="painel__gloss">
-                <span class="i18n-pt">Sua identidade de conhecimento, calculada pelo GLEX.</span>
-                <span class="i18n-en" hidden>Your knowledge identity, calculated by GLEX.</span>
-              </p>
-
-              <p class="painel__titulo">
-                <span class="i18n-pt">Insuficiência cardíaca</span
-                ><span class="i18n-en" hidden>Heart failure</span>
-              </p>
-              <p class="painel__sub">
-                <span class="i18n-pt">Assunto · 34 respostas · último contato há 41 dias</span
-                ><span class="i18n-en" hidden>Subject · 34 answers · last contact 41 days ago</span>
-              </p>
-
+              <p class="painel__titulo"><span class="i18n-pt">Insuficiência cardíaca</span><span class="i18n-en" hidden>Heart failure</span></p>
+              <p class="painel__sub"><span class="i18n-pt">34 respostas · vista pela última vez há 41 dias</span><span class="i18n-en" hidden>34 answers · last seen 41 days ago</span></p>
               <dl class="medidores">
                 <div class="medidor">
-                  <dt class="medidor__rotulo">
-                    Mastery ·
-                    <span class="i18n-pt">o quanto você domina</span
-                    ><span class="i18n-en" hidden>how much you master it</span>
-                  </dt>
+                  <dt class="medidor__rotulo"><span class="i18n-pt">O quanto você aprendeu</span><span class="i18n-en" hidden>How much you learned</span></dt>
                   <dd class="medidor__valor" data-count="89" data-suffix="%">89%</dd>
                   <dd class="medidor__trilho">
-                    <span
-                      class="medidor__preenchimento medidor__preenchimento--tenue"
-                      style="width: 89%"
-                    ></span>
+                    <span class="medidor__preenchimento medidor__preenchimento--tenue" style="width: 89%"></span>
                   </dd>
                 </div>
                 <div class="medidor">
-                  <dt class="medidor__rotulo">
-                    Retention ·
-                    <span class="i18n-pt">o quanto você lembra hoje</span
-                    ><span class="i18n-en" hidden>how much you remember today</span>
-                  </dt>
+                  <dt class="medidor__rotulo"><span class="i18n-pt">O quanto deve lembrar hoje</span><span class="i18n-en" hidden>How much you likely remember today</span></dt>
                   <dd class="medidor__valor" data-count="47" data-suffix="%">47%</dd>
                   <dd class="medidor__trilho">
                     <span class="medidor__preenchimento" style="width: 47%"></span>
                   </dd>
                 </div>
-                <div class="medidor">
-                  <dt class="medidor__rotulo">
-                    Confidence ·
-                    <span class="i18n-pt">a certeza do GLEX nessa leitura</span
-                    ><span class="i18n-en" hidden>how sure GLEX is about this reading</span>
-                  </dt>
-                  <dd class="medidor__valor" data-count="78" data-suffix="%">78%</dd>
-                  <dd class="medidor__trilho">
-                    <span
-                      class="medidor__preenchimento medidor__preenchimento--tenue"
-                      style="width: 78%"
-                    ></span>
-                  </dd>
-                </div>
               </dl>
-
               <div class="painel__rodape">
-                <span
-                  ><span class="i18n-pt">Next review · quando revisar</span
-                  ><span class="i18n-en" hidden>Next review</span></span
-                >
-                <span>
-                  <strong><span class="i18n-pt">hoje</span><span class="i18n-en" hidden>today</span></strong>
-                  <span class="i18n-pt">· a memória já caiu abaixo do limiar</span
-                  ><span class="i18n-en" hidden>· memory already dropped below the threshold</span>
-                </span>
+                <span><span class="i18n-pt">Sugestão</span><span class="i18n-en" hidden>Suggestion</span></span>
+                <span><strong><span class="i18n-pt">revisar hoje</span><span class="i18n-en" hidden>review today</span></strong></span>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- ===================== O PROBLEMA ===================== -->
       <section class="secao" id="problema" aria-labelledby="titulo-problema">
         <div class="shell">
           <div class="cabecalho-secao reveal">
-            <p class="eyebrow">
-              <span class="i18n-pt">O problema</span><span class="i18n-en" hidden>The problem</span>
-            </p>
-            <h2 id="titulo-problema">
-              <span class="i18n-pt">Estatística conta o passado. A prova cobra o presente.</span>
-              <span class="i18n-en" hidden>Statistics count the past. The exam grades the present.</span>
-            </h2>
-            <p class="lead">
-              <span class="i18n-pt">
-                Quase toda plataforma de estudo para na contagem de acertos. O número é verdadeiro e
-                não decide nada: ele descreve o que já aconteceu, não o que você responderia se a
-                questão caísse hoje.
-              </span>
-              <span class="i18n-en" hidden>
-                Almost every study platform stops at counting right answers. The number is true and
-                decides nothing: it describes what already happened, not what you'd answer if the
-                question showed up today.
-              </span>
-            </p>
+            <p class="eyebrow"><span class="i18n-pt">O problema</span><span class="i18n-en" hidden>The problem</span></p>
+            <h2 id="titulo-problema"><span class="i18n-pt">Acertar uma vez não é lembrar para sempre</span><span class="i18n-en" hidden>Getting it right once isn't remembering it forever</span></h2>
+            <p class="lead"><span class="i18n-pt">A maioria das plataformas mostra quantas questões você acertou. Esse número não muda enquanto você esquece.</span><span class="i18n-en" hidden>Most platforms show how many questions you got right. That number stays the same while you forget.</span></p>
           </div>
-
-          <div class="grade grade--2 grade--topo" style="margin-top: 3.5rem">
+          <div class="grade grade--3" style="margin-top: 3.5rem">
             <div class="cartao cartao--contorno reveal">
-              <p class="cartao__codigo cartao__codigo--tenue">
-                <span class="i18n-pt">Plataformas tradicionais</span
-                ><span class="i18n-en" hidden>Traditional platforms</span>
-              </p>
-              <ol class="fluxo">
-                <li>
-                  <span class="fluxo__no"
-                    ><span class="i18n-pt">Questões</span
-                    ><span class="i18n-en" hidden>Questions</span></span
-                  >
-                  <span class="fluxo__seta" aria-hidden="true"></span>
-                </li>
-                <li>
-                  <span class="fluxo__no"
-                    ><span class="i18n-pt">Acertos</span
-                    ><span class="i18n-en" hidden>Right answers</span></span
-                  >
-                  <span class="fluxo__seta" aria-hidden="true"></span>
-                </li>
-                <li>
-                  <span class="fluxo__no"
-                    ><span class="i18n-pt">Estatísticas</span
-                    ><span class="i18n-en" hidden>Statistics</span></span
-                  >
-                </li>
-              </ol>
-              <p class="fluxo__conclusao">
-                <span class="i18n-pt">
-                  <strong>Mostram apenas o passado.</strong> 2 de 2 e 200 de 200 dão os mesmos 100%:
-                  um é ruído, o outro é evidência. Acertar entre cinco alternativas tem 20% de
-                  chance de ser sorte, e o percentual conta o chute como conhecimento. Pior de tudo:
-                  percentual não esquece. Memória esquece.
-                </span>
-                <span class="i18n-en" hidden>
-                  <strong>They only show the past.</strong> 2 out of 2 and 200 out of 200 give the
-                  same 100%: one is noise, the other is evidence. Getting a five-option question
-                  right has a 20% chance of being luck, and the percentage counts a guess as
-                  knowledge. Worst of all: a percentage never forgets. Memory does.
-                </span>
-              </p>
+              <h3><span class="i18n-pt">A memória cai</span><span class="i18n-en" hidden>Memory fades</span></h3>
+              <p><span class="i18n-pt">Um assunto em que você foi bem há quatro meses pode já ter sumido da cabeça.</span><span class="i18n-en" hidden>A topic you did well on four months ago may already be gone.</span></p>
             </div>
-
-            <div class="cartao cartao-profundidade-suave reveal" style="--atraso: 120ms" data-brilho>
-              <div class="cartao-brilho-hover" aria-hidden="true"></div>
-              <p class="cartao__codigo">GLEX</p>
-              <ol class="fluxo fluxo--motor">
-                <li>
-                  <span class="fluxo__no">Learning Events</span>
-                  <span class="fluxo__seta" aria-hidden="true"></span>
-                </li>
-                <li>
-                  <span class="fluxo__no">Knowledge Model</span>
-                  <span class="fluxo__seta" aria-hidden="true"></span>
-                </li>
-                <li>
-                  <span class="fluxo__no">Digital Student Twin</span>
-                  <span class="fluxo__seta" aria-hidden="true"></span>
-                </li>
-                <li>
-                  <span class="fluxo__no">Recommendations</span>
-                  <span class="fluxo__seta" aria-hidden="true"></span>
-                </li>
-                <li>
-                  <span class="fluxo__no">Predictions</span>
-                  <span class="fluxo__seta" aria-hidden="true"></span>
-                </li>
-                <li><span class="fluxo__no">Study Plan</span></li>
-              </ol>
-              <p class="fluxo__conclusao">
-                <span class="i18n-pt">
-                  <strong>Modela o estado atual do seu conhecimento</strong> para decidir a próxima
-                  ação. Cada resposta ajusta a estimativa do que você sabe, essa estimativa
-                  envelhece pela curva do esquecimento (o tanto de memória que some a cada dia sem
-                  contato), e a recomendação sai do seu estado de hoje, não do seu histórico.
-                </span>
-                <span class="i18n-en" hidden>
-                  <strong>It models the current state of your knowledge</strong> to decide the next
-                  move. Every answer adjusts the estimate of what you know, that estimate ages
-                  through the forgetting curve (the memory that fades each day without contact),
-                  and the recommendation comes from your state today, not your history.
-                </span>
-              </p>
+            <div class="cartao cartao--contorno reveal">
+              <h3><span class="i18n-pt">Chute parece acerto</span><span class="i18n-en" hidden>A guess looks like a right answer</span></h3>
+              <p><span class="i18n-pt">Com cinco alternativas, uma em cada cinco respostas no chute sai certa.</span><span class="i18n-en" hidden>With five options, one in five blind guesses comes out right.</span></p>
+            </div>
+            <div class="cartao cartao--contorno reveal">
+              <h3><span class="i18n-pt">Poucas questões dizem pouco</span><span class="i18n-en" hidden>A few questions say little</span></h3>
+              <p><span class="i18n-pt">Acertar 2 de 2 e 200 de 200 dá 100% nos dois casos.</span><span class="i18n-en" hidden>2 out of 2 and 200 out of 200 both show 100%.</span></p>
             </div>
           </div>
         </div>
       </section>
-
-      <!-- ===================== TEMPO REAL ===================== -->
-      <section class="secao" id="tempo-real" aria-labelledby="titulo-tempo-real">
+      <section class="secao" id="como-funciona" aria-labelledby="titulo-como-funciona">
         <div class="shell">
           <div class="cabecalho-secao reveal">
-            <p class="eyebrow">
-              <span class="i18n-pt">Tempo real</span><span class="i18n-en" hidden>Real time</span>
-            </p>
-            <h2 id="titulo-tempo-real">
-              <span class="i18n-pt">Nada fica desatualizado. Nem por um segundo.</span>
-              <span class="i18n-en" hidden>Nothing goes stale. Not even for a second.</span>
-            </h2>
-            <p class="lead">
-              <span class="i18n-pt">
-                Você não espera o motor "processar" nada. No instante em que confirma uma resposta,
-                o GLEX já recalculou o que você deveria estudar depois.
-              </span>
-              <span class="i18n-en" hidden>
-                You don't wait for the engine to "process" anything. The instant you confirm an
-                answer, GLEX has already recalculated what you should study next.
-              </span>
-            </p>
+            <p class="eyebrow"><span class="i18n-pt">Como funciona</span><span class="i18n-en" hidden>How it works</span></p>
+            <h2 id="titulo-como-funciona"><span class="i18n-pt">Você estuda, ele ajusta</span><span class="i18n-en" hidden>You study, it adjusts</span></h2>
+            <p class="lead"><span class="i18n-pt">Não precisa preencher nada. O GLEX aprende com o que você já faz.</span><span class="i18n-en" hidden>There's nothing to fill in. GLEX learns from what you already do.</span></p>
           </div>
-
-          <div class="cartao-profundidade arquitetura diagrama--destaque reveal" style="--atraso: 100ms" data-brilho>
+          <div class="cartao-profundidade arquitetura diagrama--destaque reveal" data-brilho>
             <div class="cartao-brilho-hover" aria-hidden="true"></div>
             <ol class="diagrama">
-              <li class="diagrama__item reveal" style="--atraso: 60ms">
-                <div class="diagrama__no">
-                  <strong>
-                    <span class="i18n-pt">Você responde uma questão</span
-                    ><span class="i18n-en" hidden>You answer a question</span>
-                  </strong>
-                  <span
-                    ><span class="i18n-pt">o gatilho</span
-                    ><span class="i18n-en" hidden>the trigger</span></span
-                  >
-                </div>
+              <li class="diagrama__item">
+                <div class="diagrama__no"><strong><span class="i18n-pt">Você responde</span><span class="i18n-en" hidden>You answer</span></strong><span><span class="i18n-pt">uma questão ou um cartão</span><span class="i18n-en" hidden>a question or a card</span></span></div>
                 <span class="diagrama__elo" aria-hidden="true"></span>
               </li>
-              <li class="diagrama__item reveal" style="--atraso: 120ms">
-                <div class="diagrama__no">
-                  <strong
-                    >Learning Event
-                    <span class="i18n-pt" style="font-weight: 400">registrado</span
-                    ><span class="i18n-en" hidden style="font-weight: 400">logged</span></strong
-                  >
-                  <span
-                    ><span class="i18n-pt">gravado, nunca reescrito</span
-                    ><span class="i18n-en" hidden>written once, never rewritten</span></span
-                  >
-                </div>
+              <li class="diagrama__item">
+                <div class="diagrama__no"><strong><span class="i18n-pt">O GLEX atualiza o seu perfil</span><span class="i18n-en" hidden>GLEX updates your profile</span></strong><span><span class="i18n-pt">na mesma hora</span><span class="i18n-en" hidden>right away</span></span></div>
                 <span class="diagrama__elo" aria-hidden="true"></span>
               </li>
-              <li class="diagrama__item reveal" style="--atraso: 180ms">
-                <div class="diagrama__no">
-                  <strong>
-                    <span class="i18n-pt">Seu modelo cognitivo é atualizado</span
-                    ><span class="i18n-en" hidden>Your cognitive model updates</span>
-                  </strong>
-                  <span
-                    ><span class="i18n-pt">BKT + FSRS, na hora</span
-                    ><span class="i18n-en" hidden>BKT + FSRS, on the spot</span></span
-                  >
-                </div>
+              <li class="diagrama__item">
+                <div class="diagrama__no"><strong><span class="i18n-pt">Ele considera o tempo que passou</span><span class="i18n-en" hidden>It counts the time that has passed</span></strong><span><span class="i18n-pt">quanto mais tempo, mais se esquece</span><span class="i18n-en" hidden>the longer, the more you forget</span></span></div>
                 <span class="diagrama__elo" aria-hidden="true"></span>
               </li>
-              <li class="diagrama__item reveal" style="--atraso: 240ms">
-                <div class="diagrama__no">
-                  <strong>
-                    <span class="i18n-pt">Suas recomendações são recalculadas</span
-                    ><span class="i18n-en" hidden>Your recommendations recalculate</span>
-                  </strong>
-                  <span
-                    ><span class="i18n-pt">o ganho esperado muda</span
-                    ><span class="i18n-en" hidden>expected gain shifts</span></span
-                  >
-                </div>
-                <span class="diagrama__elo" aria-hidden="true"></span>
-              </li>
-              <li class="diagrama__item reveal" style="--atraso: 300ms">
-                <div class="diagrama__no">
-                  <strong>
-                    <span class="i18n-pt">Seu plano de estudo muda</span
-                    ><span class="i18n-en" hidden>Your study plan updates</span>
-                  </strong>
-                  <span
-                    ><span class="i18n-pt">antes da próxima questão</span
-                    ><span class="i18n-en" hidden>before the next question</span></span
-                  >
-                </div>
-              </li>
-            </ol>
-
-            <div class="diagrama__laco reveal" style="--atraso: 360ms">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <path
-                  d="M4 12a8 8 0 1 1 3 6.2M4 12v5M4 12h5"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-              </svg>
-              <span>
-                <span class="i18n-pt">E o ciclo recomeça na sua próxima resposta.</span>
-                <span class="i18n-en" hidden>And the loop starts over on your next answer.</span>
-              </span>
-            </div>
-          </div>
-
-          <div class="citacao reveal" style="--atraso: 120ms; margin-top: var(--gap-secao)">
-            <p>
-              <span class="i18n-pt">Cada sessão ensina o GLEX.</span>
-              <span class="i18n-en" hidden>Every session teaches GLEX.</span>
-            </p>
-          </div>
-
-          <details class="saiba-mais reveal" style="margin-top: var(--gap-secao)">
-            <summary>
-              <span>
-                <span class="i18n-pt">Ver o pipeline técnico completo — as oito etapas</span>
-                <span class="i18n-en" hidden>See the full technical pipeline — all eight steps</span>
-              </span>
-            </summary>
-            <div class="saiba-mais__corpo">
-              <p class="lead" style="margin-bottom: 1rem">
-                <span class="i18n-pt">
-                  Cada etapa recebe um dado, aplica uma regra escrita e entrega uma saída que a
-                  etapa seguinte sabe ler. É por isso que, no fim, dá para explicar exatamente por
-                  que aquele assunto foi escolhido.
-                </span>
-                <span class="i18n-en" hidden>
-                  Each step takes in data, applies a written rule, and hands off an output the next
-                  step knows how to read. That's why, in the end, it's possible to explain exactly
-                  why that subject was chosen.
-                </span>
-              </p>
-
-              <ol class="pipeline">
-            <li class="etapa reveal">
-              <span class="etapa__disco" aria-hidden="true">01</span>
-              <div class="etapa__corpo">
-                <p class="etapa__saida">
-                  <span class="i18n-pt">Entrada</span><span class="i18n-en" hidden>Input</span>
-                </p>
-                <h3 class="etapa__nome">Learning Events</h3>
-                <p>
-                  <span class="i18n-pt">
-                    Cada coisa que você faz vira um evento de aprendizagem: qual questão, o que você
-                    marcou, quanto tempo levou. Tudo entra por uma porta só, venha do site, do
-                    aplicativo ou do processamento em segundo plano. O registro é gravado bruto e
-                    nunca reescrito, com a classificação da questão (disciplina, assunto, banca,
-                    ano) congelada no instante em que aconteceu. Reagrupar o passado com a
-                    classificação de hoje reescreveria a sua história de estudo.
-                  </span>
-                  <span class="i18n-en" hidden>
-                    Everything you do becomes a learning event: which question, what you marked,
-                    how long it took. Everything enters through a single door, whether it comes
-                    from the website, the app, or background processing. The record is written raw
-                    and never rewritten, with the question's classification (discipline, subject,
-                    board, year) frozen at the instant it happened. Regrouping the past with
-                    today's classification would rewrite your study history.
-                  </span>
-                </p>
-              </div>
-            </li>
-
-            <li class="etapa reveal">
-              <span class="etapa__disco" aria-hidden="true">02</span>
-              <div class="etapa__corpo">
-                <p class="etapa__saida">
-                  <span class="i18n-pt">Extração de eixos</span
-                  ><span class="i18n-en" hidden>Axis extraction</span>
-                </p>
-                <h3 class="etapa__nome">Knowledge Engine</h3>
-                <p>
-                  <span class="i18n-pt">
-                    Uma resposta nunca fala de um assunto só. O motor quebra a questão nos eixos que
-                    ela toca, e eixo aqui é cada recorte pelo qual dá para medir conhecimento:
-                    disciplina, assunto, subassunto, competência, tema, tag, material, banca, ano,
-                    dificuldade e nível cognitivo. Cada eixo aprende com um peso diferente, porque
-                    conteúdo aprende rápido e contexto aprende devagar. Sem essa distinção, “banca
-                    FGV” viraria uma competência médica no seu mapa.
-                  </span>
-                  <span class="i18n-en" hidden>
-                    A single answer is never about just one subject. The engine breaks the question
-                    into the axes it touches, and an axis here is any lens knowledge can be
-                    measured through: discipline, subject, sub-subject, competency, theme, tag,
-                    material, exam board, year, difficulty, and cognitive level. Each axis learns at
-                    a different weight, because content learns fast and context learns slow.
-                    Without that distinction, “FGV exam board” would become a medical competency on
-                    your map.
-                  </span>
-                </p>
-              </div>
-            </li>
-
-            <li class="etapa reveal">
-              <span class="etapa__disco" aria-hidden="true">03</span>
-              <div class="etapa__corpo">
-                <p class="etapa__saida">
-                  <span class="i18n-pt">Estimativa</span><span class="i18n-en" hidden>Estimate</span>
-                </p>
-                <h3 class="etapa__nome">Bayesian Knowledge Tracing</h3>
-                <p>
-                  <span class="i18n-pt">
-                    Ninguém consegue abrir a sua cabeça e conferir se você domina arritmia. O BKT é
-                    o jeito clássico de estimar isso mesmo assim: ele trata o domínio como um estado
-                    escondido e cada resposta como uma pista imperfeita dele. Duas extensões
-                    nossas: a chance de chute vem do número de alternativas (verdadeiro ou falso não
-                    vale o mesmo que uma questão de cinco alternativas) e o comportamento entra na
-                    conta. Acertar depois de trocar de alternativa duas vezes e abrir o comentário
-                    pesa menos do que acertar direto.
-                  </span>
-                  <span class="i18n-en" hidden>
-                    Nobody can open your head and check whether you master arrhythmia. BKT is the
-                    classic way to estimate it anyway: it treats mastery as a hidden state and each
-                    answer as an imperfect clue about it. Two extensions of ours: the chance of a
-                    guess comes from the number of options (true-or-false isn't worth the same as a
-                    five-option question), and behavior enters the math. Getting it right after
-                    switching answers twice and opening the explanation counts as weaker evidence
-                    than getting it right straight away.
-                  </span>
-                </p>
-              </div>
-            </li>
-
-            <li class="etapa reveal">
-              <span class="etapa__disco" aria-hidden="true">04</span>
-              <div class="etapa__corpo">
-                <p class="etapa__saida">
-                  <span class="i18n-pt">Esquecimento</span
-                  ><span class="i18n-en" hidden>Forgetting</span>
-                </p>
-                <h3 class="etapa__nome">FSRS Memory Model</h3>
-                <p>
-                  <span class="i18n-pt">
-                    A estimativa envelhece. FSRS é o algoritmo de repetição espaçada que já agenda
-                    os seus flashcards: ele calcula a estabilidade de cada assunto, ou seja, quantos
-                    dias a memória aguenta antes de começar a cair. O GLEX usa esse número para
-                    envelhecer o domínio pelo tempo desde o seu último contato. Daí sai a distância
-                    entre o que você aprendeu e o que você lembra hoje.
-                  </span>
-                  <span class="i18n-en" hidden>
-                    The estimate ages. FSRS is the spaced-repetition algorithm that already
-                    schedules your flashcards: it calculates the stability of each subject, meaning
-                    how many days memory holds up before it starts to fade. GLEX uses that number
-                    to age mastery by the time since your last contact. That's where the gap
-                    between what you learned and what you remember today comes from.
-                  </span>
-                </p>
-              </div>
-            </li>
-
-            <li class="etapa reveal">
-              <span class="etapa__disco" aria-hidden="true">05</span>
-              <div class="etapa__corpo">
-                <p class="etapa__saida">
-                  <span class="i18n-pt">Estado</span><span class="i18n-en" hidden>State</span>
-                </p>
-                <h3 class="etapa__nome">Digital Student Twin™</h3>
-                <p>
-                  <span class="i18n-pt">
-                    O Student Twin™ é a sua identidade de conhecimento calculada pelo GLEX:
-                    estimativas por eixo, estado da memória e hábitos de estudo reunidos num retrato
-                    deste instante. Ele é montado a cada leitura e nunca guardado pronto, porque um
-                    retrato salvo criaria a pergunta “de quando é isto?”, e a resposta certa é
-                    sempre “de agora”.
-                  </span>
-                  <span class="i18n-en" hidden>
-                    The digital twin is your knowledge identity calculated by GLEX: estimates per
-                    axis, memory state, and study habits gathered into a snapshot of this exact
-                    moment. It's assembled on every read and never stored ready-made, because a
-                    saved snapshot would raise the question "from when is this?", and the right
-                    answer is always "from now."
-                  </span>
-                </p>
-              </div>
-            </li>
-
-            <li class="etapa reveal">
-              <span class="etapa__disco" aria-hidden="true">06</span>
-              <div class="etapa__corpo">
-                <p class="etapa__saida">
-                  <span class="i18n-pt">Decisão</span><span class="i18n-en" hidden>Decision</span>
-                </p>
-                <h3 class="etapa__nome">Recommendation Engine</h3>
-                <p>
-                  <span class="i18n-pt">
-                    O ganho esperado de cada assunto combina quatro fatores com nome: urgência (o
-                    quanto está escorrendo agora), margem (o espaço que ainda existe para melhorar),
-                    relevância (o peso daquilo na sua prova) e alavanca (o quanto consolidar aquele
-                    assunto puxa os vizinhos junto). O total é multiplicado pela certeza que o motor
-                    tem na própria leitura. A pergunta não é onde você vai pior. É onde uma hora de
-                    estudo rende mais hoje.
-                  </span>
-                  <span class="i18n-en" hidden>
-                    The expected gain of each subject combines four named factors: urgency (how
-                    much it's slipping away right now), headroom (the room that's still left to
-                    improve), relevance (its weight on your exam), and leverage (how much
-                    consolidating that subject pulls its neighbors along). The total is multiplied
-                    by how sure the engine is about its own reading. The question isn't where
-                    you're doing worst. It's where one hour of study pays off most today.
-                  </span>
-                </p>
-              </div>
-            </li>
-
-            <li class="etapa reveal">
-              <span class="etapa__disco" aria-hidden="true">07</span>
-              <div class="etapa__corpo">
-                <p class="etapa__saida">
-                  <span class="i18n-pt">Projeção</span
-                  ><span class="i18n-en" hidden>Projection</span>
-                </p>
-                <h3 class="etapa__nome">Prediction Engine</h3>
-                <p>
-                  <span class="i18n-pt">
-                    A composição da prova (quanto ela costuma cobrar de cada assunto) é medida nas
-                    provas reais daquela banca que já estão no banco. Sobre ela, o motor projeta o
-                    seu desempenho questão a questão e devolve uma faixa no lugar de um número
-                    exato, junto com a cobertura: a fatia da prova sobre a qual ele realmente tem
-                    evidência sua.
-                  </span>
-                  <span class="i18n-en" hidden>
-                    The exam's composition (how much it usually asks about each subject) is
-                    measured from that board's real past exams already in the bank. On top of it,
-                    the engine projects your performance question by question and returns a range
-                    instead of an exact number, along with coverage: the slice of the exam it
-                    actually has evidence about you on.
-                  </span>
-                </p>
-              </div>
-            </li>
-
-            <li class="etapa reveal">
-              <span class="etapa__disco" aria-hidden="true">08</span>
-              <div class="etapa__corpo">
-                <p class="etapa__saida">
-                  <span class="i18n-pt">Saída</span><span class="i18n-en" hidden>Output</span>
-                </p>
-                <h3 class="etapa__nome">Dashboard</h3>
-                <p>
-                  <span class="i18n-pt">
-                    Mapa de conhecimento, radar, evolução no tempo, forças, fraquezas, plano de
-                    estudo e listas inteligentes. Site e aplicativo leem os mesmos campos do mesmo
-                    motor, então mostram os mesmos números.
-                  </span>
-                  <span class="i18n-en" hidden>
-                    Knowledge map, radar, evolution over time, strengths, weaknesses, study plan,
-                    and smart lists. Website and app read the same fields from the same engine, so
-                    they show the same numbers.
-                  </span>
-                </p>
-              </div>
-            </li>
-          </ol>
-            </div>
-          </details>
-        </div>
-      </section>
-
-      <!-- ===================== DIGITAL STUDENT TWIN ===================== -->
-      <section class="secao" id="gemeo" aria-labelledby="titulo-gemeo">
-        <div class="shell">
-          <div class="cabecalho-secao reveal">
-            <p class="eyebrow">Digital Student Twin</p>
-            <h2 id="titulo-gemeo">
-              <span class="i18n-pt">O que você aprendeu não é o que você lembra hoje.</span>
-              <span class="i18n-en" hidden>What you learned isn't what you remember today.</span>
-            </h2>
-            <p class="lead">
-              <span class="i18n-pt">
-                O Digital Student Twin, é a sua identidade de conhecimento
-                calculada pelo GLEX: o retrato do que você sabe neste momento, assunto por assunto.
-                Um painel de estatísticas comum diz “89% de acerto em cardiologia”. O seu perfil diz
-                outra coisa, e é a única que serve para decidir o estudo de hoje:
-                <strong>o domínio é 89%, o último contato foi há 41 dias, a memória dura cerca de 9
-                dias sem reforço, e a chance de você lembrar agora é 47%</strong>.
-              </span>
-              <span class="i18n-en" hidden>
-                The Digital Student Twin is your knowledge identity calculated by GLEX: the picture
-                of what you know at this exact moment, subject by subject. A regular stats panel
-                says “89% correct in cardiology.” Your twin says something else, and it's the only
-                one useful for deciding what to study today:
-                <strong>mastery is 89%, last contact was 41 days ago, memory holds for about 9 days
-                without reinforcement, and the chance you remember it right now is 47%</strong>.
-              </span>
-            </p>
-          </div>
-
-          <!-- Diagrama-estrela: o mesmo gêmeo, em quatro passos, pensado para
-               ser entendido em poucos segundos antes de qualquer número. -->
-          <div
-            class="cartao-profundidade arquitetura diagrama--destaque reveal"
-            style="--atraso: 80ms; margin-top: 3.5rem"
-            data-brilho
-          >
-            <div class="cartao-brilho-hover" aria-hidden="true"></div>
-            <ol class="diagrama">
-              <li class="diagrama__item reveal" style="--atraso: 60ms">
-                <div class="diagrama__no">
-                  <strong>Mastery</strong>
-                  <span
-                    ><span class="i18n-pt">o que você já dominou</span
-                    ><span class="i18n-en" hidden>what you've already mastered</span></span
-                  >
-                </div>
-                <span class="diagrama__elo" aria-hidden="true"></span>
-              </li>
-              <li class="diagrama__item reveal" style="--atraso: 120ms">
-                <div class="diagrama__no">
-                  <strong>
-                    <span class="i18n-pt">Esquecimento</span
-                    ><span class="i18n-en" hidden>Memory decay</span>
-                  </strong>
-                  <span
-                    ><span class="i18n-pt">o quanto some com o tempo</span
-                    ><span class="i18n-en" hidden>how much fades with time</span></span
-                  >
-                </div>
-                <span class="diagrama__elo" aria-hidden="true"></span>
-              </li>
-              <li class="diagrama__item reveal" style="--atraso: 180ms">
-                <div class="diagrama__no">
-                  <strong>Retention</strong>
-                  <span
-                    ><span class="i18n-pt">o que sobra agora</span
-                    ><span class="i18n-en" hidden>what's left right now</span></span
-                  >
-                </div>
-                <span class="diagrama__elo" aria-hidden="true"></span>
-              </li>
-              <li class="diagrama__item reveal" style="--atraso: 240ms">
-                <div class="diagrama__no">
-                  <strong>
-                    <span class="i18n-pt">Revisar hoje</span
-                    ><span class="i18n-en" hidden>Review today</span>
-                  </strong>
-                  <span
-                    ><span class="i18n-pt">a recomendação que sai daqui</span
-                    ><span class="i18n-en" hidden>the recommendation that follows</span></span
-                  >
-                </div>
+              <li class="diagrama__item">
+                <div class="diagrama__no"><strong><span class="i18n-pt">A sugestão de estudo muda</span><span class="i18n-en" hidden>Your study suggestion changes</span></strong><span><span class="i18n-pt">para o que mais ajuda agora</span><span class="i18n-en" hidden>to what helps most now</span></span></div>
               </li>
             </ol>
           </div>
-
-          <div class="grade grade--2 grade--topo" style="margin-top: 3.5rem">
-            <div class="moldura reveal" data-brilho>
-              <div class="cartao-profundidade painel">
-                <div class="cartao-brilho-hover" aria-hidden="true"></div>
-                <div class="painel__topo">
-                  <span class="painel__pulso">
-                    <span class="i18n-pt">Estado por eixo</span
-                    ><span class="i18n-en" hidden>State per axis</span>
-                  </span>
-                  <span
-                    ><span class="i18n-pt">três números</span
-                    ><span class="i18n-en" hidden>three numbers</span></span
-                  >
-                </div>
-                <p class="painel__gloss">
-                  <span class="i18n-pt">
-                    Cada assunto da sua identidade de conhecimento é descrito por estes três
-                    números, e nunca por um só.
-                  </span>
-                  <span class="i18n-en" hidden>
-                    Every subject in your knowledge identity is described by these three numbers,
-                    never by just one.
-                  </span>
-                </p>
-                <dl class="medidores" style="margin-top: 1.5rem">
-                  <div class="medidor">
-                    <dt class="medidor__rotulo">
-                      Mastery ·
-                      <span class="i18n-pt">a chance de você dominar o assunto</span
-                      ><span class="i18n-en" hidden>the chance you master the subject</span>
-                    </dt>
-                    <dd class="medidor__valor" data-count="89" data-suffix="%">89%</dd>
-                    <dd class="medidor__trilho">
-                      <span
-                        class="medidor__preenchimento medidor__preenchimento--tenue"
-                        style="width: 89%"
-                      ></span>
-                    </dd>
-                  </div>
-                  <div class="medidor">
-                    <dt class="medidor__rotulo">
-                      Retention ·
-                      <span class="i18n-pt">a chance de você lembrar disso agora</span
-                      ><span class="i18n-en" hidden>the chance you remember it right now</span>
-                    </dt>
-                    <dd class="medidor__valor" data-count="47" data-suffix="%">47%</dd>
-                    <dd class="medidor__trilho">
-                      <span class="medidor__preenchimento" style="width: 47%"></span>
-                    </dd>
-                  </div>
-                  <div class="medidor">
-                    <dt class="medidor__rotulo">
-                      Confidence ·
-                      <span class="i18n-pt">quanta evidência sustenta a leitura</span
-                      ><span class="i18n-en" hidden>how much evidence backs the reading</span>
-                    </dt>
-                    <dd class="medidor__valor" data-count="78" data-suffix="%">78%</dd>
-                    <dd class="medidor__trilho">
-                      <span
-                        class="medidor__preenchimento medidor__preenchimento--tenue"
-                        style="width: 78%"
-                      ></span>
-                    </dd>
-                  </div>
-                </dl>
-                <div class="painel__rodape">
-                  <span
-                    ><span class="i18n-pt">Next review · quando revisar</span
-                    ><span class="i18n-en" hidden>Next review</span></span
-                  >
-                  <span>
-                    <strong
-                      ><span class="i18n-pt">hoje</span
-                      ><span class="i18n-en" hidden>today</span></strong
-                    >
-                    <span class="i18n-pt">· pela curva do esquecimento</span
-                    ><span class="i18n-en" hidden>· by the forgetting curve</span>
-                  </span>
-                </div>
-              </div>
-            </div>
-
-            <div style="display: flex; flex-direction: column; gap: 1rem">
-              <div class="cartao cartao--contorno reveal">
-                <h3>
-                  <span class="i18n-pt">Retention é o domínio já descontado o esquecimento</span>
-                  <span class="i18n-en" hidden
-                    >Retention is mastery with forgetting already subtracted</span
-                  >
-                </h3>
-                <p>
-                  <span class="i18n-pt">
-                    A classificação de muito forte a muito fraco no seu mapa sai da retenção, não do
-                    acerto bruto. Um assunto com 95% de acerto visto há quatro meses não está forte.
-                    É memória que já escorreu, e chamar isso de força é o que faz alguém deixar de
-                    revisar.
-                  </span>
-                  <span class="i18n-en" hidden>
-                    The rating from very strong to very weak on your map comes from retention, not
-                    raw accuracy. A subject with 95% accuracy seen four months ago isn't strong.
-                    It's memory that has already faded, and calling it strong is exactly what makes
-                    someone stop reviewing.
-                  </span>
-                </p>
-              </div>
-
-              <div class="cartao cartao--contorno reveal" style="--atraso: 100ms">
-                <h3>
-                  <span class="i18n-pt">Confidence decide se o motor abre a boca</span>
-                  <span class="i18n-en" hidden>Confidence decides if the engine speaks up</span>
-                </h3>
-                <p>
-                  <span class="i18n-pt">
-                    A confiança mede quanta evidência existe sobre você naquele assunto: quantas
-                    respostas suas e há quanto tempo. Ela nunca aumenta o seu domínio. Ela decide se
-                    o GLEX pode dar diagnóstico: abaixo do limiar, o assunto aparece como dados
-                    insuficientes, nunca como fraco. Duas respostas não autorizam ninguém a dizer
-                    que você é fraco em cardiologia.
-                  </span>
-                  <span class="i18n-en" hidden>
-                    Confidence measures how much evidence exists about you on that subject: how
-                    many answers of yours, and how recent. It never boosts your mastery. It decides
-                    whether GLEX can give a diagnosis: below the threshold, the subject shows up as
-                    insufficient data, never as weak. Two answers don't authorize anyone to say
-                    you're weak in cardiology.
-                  </span>
-                </p>
-              </div>
-
-              <div class="cartao cartao--contorno reveal" style="--atraso: 200ms">
-                <h3>
-                  <span class="i18n-pt">Sua identidade também mostra o que está escorrendo</span>
-                  <span class="i18n-en" hidden>Your identity also shows what's slipping away</span>
-                </h3>
-                <p>
-                  <span class="i18n-pt">
-                    Assuntos com domínio alto e retenção bem abaixo entram numa lista à parte: o que
-                    você está esquecendo agora, enquanto lê isto. O alerta precisa ser raro para ser
-                    levado a sério, então a queda tem um tamanho mínimo antes de virar aviso.
-                  </span>
-                  <span class="i18n-en" hidden>
-                    Subjects with high mastery and much lower retention land on a separate list:
-                    what you're forgetting right now, while you read this. The alert has to be rare
-                    to be taken seriously, so the drop needs a minimum size before it becomes a
-                    warning.
-                  </span>
-                </p>
-              </div>
-            </div>
-          </div>
         </div>
       </section>
-
-      <!-- ===================== POR QUE É DIFERENTE ===================== -->
-      <section class="secao" id="diferente" aria-labelledby="titulo-diferente">
+      <section class="secao" id="sinais" aria-labelledby="titulo-sinais">
         <div class="shell">
           <div class="cabecalho-secao reveal">
-            <p class="eyebrow">
-              <span class="i18n-pt">Por que o GLEX é diferente</span
-              ><span class="i18n-en" hidden>Why GLEX is different</span>
-            </p>
-            <h2 id="titulo-diferente">
-              <span class="i18n-pt">Não é uma versão nova do mesmo relatório.</span>
-              <span class="i18n-en" hidden>It's not a new version of the same report.</span>
-            </h2>
-            <p class="lead">
-              <span class="i18n-pt">
-                A diferença não está na quantidade de gráficos. Está no que cada lado sabe fazer com
-                a mesma resposta sua.
-              </span>
-              <span class="i18n-en" hidden>
-                The difference isn't in how many charts there are. It's in what each side can do
-                with the same answer of yours.
-              </span>
-            </p>
+            <p class="eyebrow"><span class="i18n-pt">O que ele observa</span><span class="i18n-en" hidden>What it looks at</span></p>
+            <h2 id="titulo-sinais"><span class="i18n-pt">Além de certo ou errado</span><span class="i18n-en" hidden>Beyond right or wrong</span></h2>
+            <p class="lead"><span class="i18n-pt">O jeito como você responde também conta.</span><span class="i18n-en" hidden>The way you answer counts too.</span></p>
           </div>
-
-          <div class="grade grade--2 grade--topo" style="margin-top: 3.5rem">
+          <div class="grade grade--3" style="margin-top: 3.5rem">
             <div class="cartao cartao--contorno reveal">
-              <p class="cartao__codigo cartao__codigo--tenue">
-                <span class="i18n-pt">Plataformas tradicionais</span
-                ><span class="i18n-en" hidden>Traditional platforms</span>
-              </p>
-              <ul style="display: flex; flex-direction: column; gap: 0.875rem; margin-top: 1.25rem">
-                <li style="display: flex; gap: 0.75rem; font-size: 0.9375rem; color: var(--color-muted)">
-                  <span aria-hidden="true" style="color: var(--color-subtle)">–</span>
-                  <span
-                    ><span class="i18n-pt">Contam acertos</span
-                    ><span class="i18n-en" hidden>Count right answers</span></span
-                  >
-                </li>
-                <li style="display: flex; gap: 0.75rem; font-size: 0.9375rem; color: var(--color-muted)">
-                  <span aria-hidden="true" style="color: var(--color-subtle)">–</span>
-                  <span
-                    ><span class="i18n-pt">Mostram porcentagens fixas</span
-                    ><span class="i18n-en" hidden>Show fixed percentages</span></span
-                  >
-                </li>
-                <li style="display: flex; gap: 0.75rem; font-size: 0.9375rem; color: var(--color-muted)">
-                  <span aria-hidden="true" style="color: var(--color-subtle)">–</span>
-                  <span
-                    ><span class="i18n-pt">Estatísticas estáticas, do dia em que foram calculadas</span
-                    ><span class="i18n-en" hidden
-                      >Static statistics, frozen on the day they were calculated</span
-                    ></span
-                  >
-                </li>
-                <li style="display: flex; gap: 0.75rem; font-size: 0.9375rem; color: var(--color-muted)">
-                  <span aria-hidden="true" style="color: var(--color-subtle)">–</span>
-                  <span
-                    ><span class="i18n-pt">Tratam todo mundo do mesmo jeito</span
-                    ><span class="i18n-en" hidden>Treat everyone the same way</span></span
-                  >
-                </li>
-              </ul>
+              <h3><span class="i18n-pt">Quanto tempo levou</span><span class="i18n-en" hidden>How long you took</span></h3>
+              <p><span class="i18n-pt">Responder na hora é diferente de pensar quatro minutos.</span><span class="i18n-en" hidden>Answering at once is different from thinking for four minutes.</span></p>
             </div>
-
-            <div class="cartao cartao-profundidade-suave reveal" style="--atraso: 120ms" data-brilho>
-              <div class="cartao-brilho-hover" aria-hidden="true"></div>
-              <p class="cartao__codigo">GLEX</p>
-              <ul style="display: flex; flex-direction: column; gap: 0.875rem; margin-top: 1.25rem">
-                <li style="display: flex; gap: 0.75rem; font-size: 0.9375rem; color: var(--color-foreground)">
-                  <span aria-hidden="true" style="color: var(--color-brand-600)">✓</span>
-                  <span
-                    ><span class="i18n-pt">Modela conhecimento, não só acerto</span
-                    ><span class="i18n-en" hidden>Models knowledge, not just accuracy</span></span
-                  >
-                </li>
-                <li style="display: flex; gap: 0.75rem; font-size: 0.9375rem; color: var(--color-foreground)">
-                  <span aria-hidden="true" style="color: var(--color-brand-600)">✓</span>
-                  <span
-                    ><span class="i18n-pt">Estima sua memória, não só seu histórico</span
-                    ><span class="i18n-en" hidden>Estimates your memory, not just your history</span
-                    ></span
-                  >
-                </li>
-                <li style="display: flex; gap: 0.75rem; font-size: 0.9375rem; color: var(--color-foreground)">
-                  <span aria-hidden="true" style="color: var(--color-brand-600)">✓</span>
-                  <span
-                    ><span class="i18n-pt">Prevê o esquecimento antes de ele acontecer</span
-                    ><span class="i18n-en" hidden>Predicts forgetting before it happens</span></span
-                  >
-                </li>
-                <li style="display: flex; gap: 0.75rem; font-size: 0.9375rem; color: var(--color-foreground)">
-                  <span aria-hidden="true" style="color: var(--color-brand-600)">✓</span>
-                  <span
-                    ><span class="i18n-pt">Personaliza o plano de estudo, aluno por aluno</span
-                    ><span class="i18n-en" hidden>Personalizes the study plan, student by student</span
-                    ></span
-                  >
-                </li>
-                <li style="display: flex; gap: 0.75rem; font-size: 0.9375rem; color: var(--color-foreground)">
-                  <span aria-hidden="true" style="color: var(--color-brand-600)">✓</span>
-                  <span
-                    ><span class="i18n-pt">Explica cada recomendação com o motivo em cima da mesa</span
-                    ><span class="i18n-en" hidden
-                      >Explains every recommendation with the reasoning on the table</span
-                    ></span
-                  >
-                </li>
-                <li style="display: flex; gap: 0.75rem; font-size: 0.9375rem; color: var(--color-foreground)">
-                  <span aria-hidden="true" style="color: var(--color-brand-600)">✓</span>
-                  <span
-                    ><span class="i18n-pt">Aprende continuamente, a cada resposta sua</span
-                    ><span class="i18n-en" hidden>Learns continuously, with every answer of yours</span
-                    ></span
-                  >
-                </li>
-              </ul>
+            <div class="cartao cartao--contorno reveal">
+              <h3><span class="i18n-pt">Se mudou de ideia</span><span class="i18n-en" hidden>Whether you changed your mind</span></h3>
+              <p><span class="i18n-pt">Trocar de alternativa várias vezes indica dúvida.</span><span class="i18n-en" hidden>Switching options several times points to doubt.</span></p>
+            </div>
+            <div class="cartao cartao--contorno reveal">
+              <h3><span class="i18n-pt">Se pediu ajuda ou pulou</span><span class="i18n-en" hidden>Whether you asked for help or skipped</span></h3>
+              <p><span class="i18n-pt">Mostra onde você está travando.</span><span class="i18n-en" hidden>It shows where you're getting stuck.</span></p>
             </div>
           </div>
         </div>
       </section>
-
-      <!-- ===================== CADA INTERAÇÃO ENSINA O GLEX ===================== -->
-      <section class="secao" id="interacoes" aria-labelledby="titulo-interacoes">
+      <section class="secao" id="o-que-estudar" aria-labelledby="titulo-o-que-estudar">
         <div class="shell">
           <div class="cabecalho-secao reveal">
-            <p class="eyebrow">Every interaction teaches GLEX</p>
-            <h2 id="titulo-interacoes">
-              <span class="i18n-pt">Cada interação ensina alguma coisa ao motor.</span>
-              <span class="i18n-en" hidden>Every interaction teaches the engine something.</span>
-            </h2>
-            <p class="lead">
-              <span class="i18n-pt">
-                Não só o acerto. O tempo que você levou, a alternativa que trocou, a ajuda que pediu
-                e a questão que pulou também são sinal, e cada um deles ajusta a sua identidade de
-                conhecimento. Um “certo ou errado” sozinho joga tudo isso fora.
-              </span>
-              <span class="i18n-en" hidden>
-                Not just right or wrong. The time you took, the option you switched, the help you
-                asked for, and the question you skipped are all signal too, and each one adjusts
-                your knowledge identity. A plain “right or wrong” throws all of that away.
-              </span>
-            </p>
+            <p class="eyebrow"><span class="i18n-pt">O que estudar</span><span class="i18n-en" hidden>What to study</span></p>
+            <h2 id="titulo-o-que-estudar"><span class="i18n-pt">Nem sempre é o seu assunto mais fraco</span><span class="i18n-en" hidden>It isn't always your weakest topic</span></h2>
+            <p class="lead"><span class="i18n-pt">O GLEX procura onde a sua próxima hora de estudo rende mais, e diz o motivo.</span><span class="i18n-en" hidden>GLEX looks for where your next hour of study pays off most, and tells you why.</span></p>
           </div>
-
-          <div class="grade grade--4" style="margin-top: 3.5rem">
+          <div class="grade grade--3" style="margin-top: 3.5rem">
             <div class="cartao cartao--contorno reveal">
-              <p class="cartao__codigo">Answered question</p>
-              <h3>
-                <span class="i18n-pt">Questão respondida</span
-                ><span class="i18n-en" hidden>Question answered</span>
-              </h3>
-              <p>
-                <span class="i18n-pt"
-                  >O evento central. Atualiza a estimativa em todos os eixos que a questão
-                  toca.</span
-                >
-                <span class="i18n-en" hidden
-                  >The central event. Updates the estimate on every axis the question touches.</span
-                >
-              </p>
-            </div>
-            <div class="cartao cartao--contorno reveal" style="--atraso: 60ms">
-              <p class="cartao__codigo">Flashcard review</p>
-              <h3>
-                <span class="i18n-pt">Revisão de flashcard</span
-                ><span class="i18n-en" hidden>Flashcard review</span>
-              </h3>
-              <p>
-                <span class="i18n-pt">
-                  Alimenta a mesma identidade das questões. Revisar um cartão de arritmia move a
-                  estimativa sobre arritmia, em outra intensidade, no mesmo eixo.
-                </span>
-                <span class="i18n-en" hidden>
-                  Feeds the same identity as questions. Reviewing an arrhythmia card moves the
-                  estimate on arrhythmia, at a different intensity, on the same axis.
-                </span>
-              </p>
-            </div>
-            <div class="cartao cartao--contorno reveal" style="--atraso: 120ms">
-              <p class="cartao__codigo">Opened explanation</p>
-              <h3>
-                <span class="i18n-pt">Resolução aberta</span
-                ><span class="i18n-en" hidden>Explanation opened</span>
-              </h3>
-              <p>
-                <span class="i18n-pt">
-                  Abrir o comentário não prova domínio, então não mexe na estimativa. Mexe no
-                  contexto: “precisou de ajuda em 60% das questões de farmacologia” já é um sinal.
-                </span>
-                <span class="i18n-en" hidden>
-                  Opening the explanation doesn't prove mastery, so it doesn't touch the estimate.
-                  It touches context: “needed help on 60% of pharmacology questions” is already a
-                  signal.
-                </span>
-              </p>
-            </div>
-            <div class="cartao cartao--contorno reveal" style="--atraso: 180ms">
-              <p class="cartao__codigo">Tutor session</p>
-              <h3>
-                <span class="i18n-pt">Tutor acionado</span
-                ><span class="i18n-en" hidden>Tutor triggered</span>
-              </h3>
-              <p>
-                <span class="i18n-pt"
-                  >Registra onde você travou a ponto de pedir ajuda, e em que assunto isso se
-                  repete.</span
-                >
-                <span class="i18n-en" hidden
-                  >Records where you got stuck enough to ask for help, and which subject it keeps
-                  happening in.</span
-                >
-              </p>
+              <h3><span class="i18n-pt">Você está esquecendo?</span><span class="i18n-en" hidden>Are you forgetting it?</span></h3>
+              <p><span class="i18n-pt">Revisar o que já aprendeu costuma ser rápido.</span><span class="i18n-en" hidden>Reviewing what you already learned is usually quick.</span></p>
             </div>
             <div class="cartao cartao--contorno reveal">
-              <p class="cartao__codigo">Changed answer</p>
-              <h3>
-                <span class="i18n-pt">Troca de alternativa</span
-                ><span class="i18n-en" hidden>Answer changed</span>
-              </h3>
-              <p>
-                <span class="i18n-pt">
-                  Quantas vezes você mudou de ideia antes de confirmar. Entra na conta como chance
-                  maior de a resposta ter sido sorte.
-                </span>
-                <span class="i18n-en" hidden>
-                  How many times you changed your mind before confirming. It factors in as a higher
-                  chance the answer was luck.
-                </span>
-              </p>
+              <h3><span class="i18n-pt">Dá para melhorar muito?</span><span class="i18n-en" hidden>Is there much to gain?</span></h3>
+              <p><span class="i18n-pt">Onde você já tem uma base, o avanço vem mais fácil.</span><span class="i18n-en" hidden>Where you already have a base, progress comes more easily.</span></p>
             </div>
-            <div class="cartao cartao--contorno reveal" style="--atraso: 60ms">
-              <p class="cartao__codigo">Time spent</p>
-              <h3>
-                <span class="i18n-pt">Tempo de resposta</span
-                ><span class="i18n-en" hidden>Time to answer</span>
-              </h3>
-              <p>
-                <span class="i18n-pt">
-                  Acertar em 20 segundos e acertar em 4 minutos não valem a mesma coisa. Valores
-                  absurdos são descartados na entrada, antes de contaminar a métrica para sempre.
-                </span>
-                <span class="i18n-en" hidden>
-                  Getting it right in 20 seconds and getting it right in 4 minutes aren't worth the
-                  same. Absurd values are discarded on entry, before they contaminate the metric
-                  forever.
-                </span>
-              </p>
+            <div class="cartao cartao--contorno reveal">
+              <h3><span class="i18n-pt">Cai muito na prova?</span><span class="i18n-en" hidden>Does the exam ask it often?</span></h3>
+              <p><span class="i18n-pt">Assunto que aparece mais pesa mais.</span><span class="i18n-en" hidden>Topics that show up more count for more.</span></p>
             </div>
-            <div class="cartao cartao--contorno reveal" style="--atraso: 120ms">
-              <p class="cartao__codigo">Skipped question</p>
-              <h3>
-                <span class="i18n-pt">Questão pulada</span
-                ><span class="i18n-en" hidden>Question skipped</span>
-              </h3>
-              <p>
-                <span class="i18n-pt"
-                  >Sair sem responder também informa: é onde você não quis nem tentar.</span
-                >
-                <span class="i18n-en" hidden
-                  >Leaving without answering informs too: it's where you didn't even want to
-                  try.</span
-                >
-              </p>
+            <div class="cartao cartao--contorno reveal">
+              <h3><span class="i18n-pt">Ajuda em outros assuntos?</span><span class="i18n-en" hidden>Does it help with other topics?</span></h3>
+              <p><span class="i18n-pt">Alguns servem de base para os vizinhos.</span><span class="i18n-en" hidden>Some are the groundwork for their neighbors.</span></p>
             </div>
-            <div class="cartao cartao--contorno reveal" style="--atraso: 180ms">
-              <p class="cartao__codigo">Learning session</p>
-              <h3>
-                <span class="i18n-pt">Sessão de estudo</span
-                ><span class="i18n-en" hidden>Study session</span>
-              </h3>
-              <p>
-                <span class="i18n-pt">
-                  Início, conclusão e abandono. É o que transforma respostas soltas em hábito
-                  observável: horário, ritmo e o ponto em que a sessão costuma acabar.
-                </span>
-                <span class="i18n-en" hidden>
-                  Start, completion, and abandonment. It's what turns loose answers into an
-                  observable habit: time of day, pace, and the point where the session tends to
-                  end.
-                </span>
-              </p>
+            <div class="cartao cartao--contorno reveal">
+              <h3><span class="i18n-pt">Quanto tempo você tem?</span><span class="i18n-en" hidden>How much time do you have?</span></h3>
+              <p><span class="i18n-pt">Diga os minutos e a sessão é montada para caber neles.</span><span class="i18n-en" hidden>Give the minutes and the session is built to fit.</span></p>
             </div>
-          </div>
-
-          <p class="nota reveal" style="margin-top: 2rem">
-            <span class="i18n-pt">
-              Todos os sinais além do acerto são opcionais por decisão de arquitetura. Um cliente
-              que só sabe enviar “acertou ou errou” continua funcionando igual, e o perfil apenas
-              fica mais pobre. Toda escrita do motor também roda isolada: se a inteligência falhar,
-              sua resposta é registrada do mesmo jeito.
-            </span>
-            <span class="i18n-en" hidden>
-              Every signal beyond right-or-wrong is optional by architectural decision. A client
-              that only knows how to send “right or wrong” keeps working exactly the same, and the
-              profile just ends up poorer. Every write from the engine also runs isolated: if the
-              intelligence fails, your answer still gets recorded the same way.
-            </span>
-          </p>
-
-          <div class="citacao reveal" style="--atraso: 120ms; margin-top: var(--gap-secao)">
-            <p>
-              <span class="i18n-pt">O GLEX nunca para de aprender como você aprende.</span>
-              <span class="i18n-en" hidden>GLEX never stops learning how you learn.</span>
-            </p>
+            <div class="cartao cartao--contorno reveal">
+              <h3><span class="i18n-pt">Pouca informação?</span><span class="i18n-en" hidden>Not enough to go on?</span></h3>
+              <p><span class="i18n-pt">Com poucas respostas, ele avisa que ainda não sabe dizer.</span><span class="i18n-en" hidden>With only a few answers, it tells you it can't say yet.</span></p>
+            </div>
           </div>
         </div>
       </section>
-
-      <!-- ===================== RECOMENDAÇÕES ===================== -->
-      <section class="secao" id="recomendacoes" aria-labelledby="titulo-recomendacoes">
-        <div class="shell">
-          <div class="cabecalho-secao reveal">
-            <p class="eyebrow">Personalized recommendations</p>
-            <h2 id="titulo-recomendacoes">
-              <span class="i18n-pt">A recomendação chega com a conta aberta.</span>
-              <span class="i18n-en" hidden>The recommendation arrives with its math shown.</span>
-            </h2>
-            <p class="lead">
-              <span class="i18n-pt">
-                Mandar você sempre para o assunto mais fraco ignora três coisas: o que está
-                escorrendo agora, a prova que vem e o custo de aprender do zero. GLEX calcula ganho
-                esperado e mostra de onde ele veio.
-              </span>
-              <span class="i18n-en" hidden>
-                Always sending you to the weakest subject ignores three things: what's slipping
-                away right now, the exam that's coming, and the cost of learning from scratch. GLEX
-                calculates expected gain and shows where it came from.
-              </span>
-            </p>
-          </div>
-
-          <div class="grade grade--2 grade--topo" style="margin-top: 3.5rem">
-            <div class="moldura reveal" data-brilho>
-              <div class="cartao-profundidade painel">
-                <div class="cartao-brilho-hover" aria-hidden="true"></div>
-                <div class="painel__topo">
-                  <span class="painel__pulso">
-                    <span class="i18n-pt">Próxima melhor ação</span
-                    ><span class="i18n-en" hidden>Next best action</span>
-                  </span>
-                  <span
-                    ><span class="i18n-pt">cerca de 25 min</span
-                    ><span class="i18n-en" hidden>about 25 min</span></span
-                  >
-                </div>
-
-                <p class="painel__titulo">
-                  <span class="i18n-pt">Revisar insuficiência cardíaca</span
-                  ><span class="i18n-en" hidden>Review heart failure</span>
-                </p>
-                <p class="painel__sub">
-                  <span class="i18n-pt">18 questões priorizadas e 12 cartões vencidos</span
-                  ><span class="i18n-en" hidden>18 prioritized questions and 12 overdue cards</span>
-                </p>
-
-                <div class="etiquetas">
-                  <span class="etiqueta">Memory decay</span>
-                  <span class="etiqueta">High exam impact</span>
-                  <span class="etiqueta">Expected score gain</span>
-                </div>
-
-                <dl class="medidores">
-                  <div class="medidor">
-                    <dt class="medidor__rotulo">
-                      Urgency ·
-                      <span class="i18n-pt">o quanto está escorrendo agora</span
-                      ><span class="i18n-en" hidden>how much is slipping away right now</span>
-                    </dt>
-                    <dd class="medidor__valor">
-                      <span class="i18n-pt">alta</span><span class="i18n-en" hidden>high</span>
-                    </dd>
-                    <dd class="medidor__trilho">
-                      <span class="medidor__preenchimento" style="width: 84%"></span>
-                    </dd>
-                  </div>
-                  <div class="medidor">
-                    <dt class="medidor__rotulo">
-                      Confidence ·
-                      <span class="i18n-pt">quanta evidência sustenta isso</span
-                      ><span class="i18n-en" hidden>how much evidence backs it</span>
-                    </dt>
-                    <dd class="medidor__valor" data-count="78" data-suffix="%">78%</dd>
-                    <dd class="medidor__trilho">
-                      <span
-                        class="medidor__preenchimento medidor__preenchimento--tenue"
-                        style="width: 78%"
-                      ></span>
-                    </dd>
-                  </div>
-                  <div class="medidor">
-                    <dt class="medidor__rotulo">
-                      Estimated impact ·
-                      <span class="i18n-pt">o quanto muda sua nota</span
-                      ><span class="i18n-en" hidden>how much it moves your score</span>
-                    </dt>
-                    <dd class="medidor__valor">
-                      <span class="i18n-pt">alto</span><span class="i18n-en" hidden>high</span>
-                    </dd>
-                    <dd class="medidor__trilho">
-                      <span
-                        class="medidor__preenchimento medidor__preenchimento--tenue"
-                        style="width: 71%"
-                      ></span>
-                    </dd>
-                  </div>
-                </dl>
-
-                <div class="painel__rodape">
-                  <span
-                    ><span class="i18n-pt">Por quê</span
-                    ><span class="i18n-en" hidden>Why</span></span
-                  >
-                  <span style="text-align: right; max-width: 26ch">
-                    <span class="i18n-pt">
-                      <strong>Você chegou a dominar 89%</strong>, mas o último contato foi há 41
-                      dias e a chance de lembrar hoje caiu para 47%.
-                    </span>
-                    <span class="i18n-en" hidden>
-                      <strong>You reached 89% mastery</strong>, but last contact was 41 days ago and
-                      the chance you remember it today dropped to 47%.
-                    </span>
-                  </span>
-                </div>
-              </div>
-            </div>
-
-            <div style="display: flex; flex-direction: column; gap: 1rem">
-              <div class="cartao cartao--contorno reveal">
-                <h3>
-                  <span class="i18n-pt">Os quatro fatores do ganho esperado</span
-                  ><span class="i18n-en" hidden>The four factors of expected gain</span>
-                </h3>
-                <p>
-                  <span class="i18n-pt">
-                    Os quatro pesos somam 100% e vivem num lugar só dentro do motor. Mexer neles
-                    muda a política de recomendação inteira, e é assim por decisão.
-                  </span>
-                  <span class="i18n-en" hidden>
-                    The four weights add up to 100% and live in one single place inside the engine.
-                    Changing them changes the entire recommendation policy, and that's deliberate.
-                  </span>
-                </p>
-                <div class="numeros numeros--dois" style="margin-top: 1.25rem">
-                  <div class="numero">
-                    <span class="numero__valor" data-count="35" data-suffix="%">35%</span>
-                    <span class="numero__rotulo">
-                      <span class="i18n-pt">Urgência: o quanto está escorrendo agora</span
-                      ><span class="i18n-en" hidden>Urgency: how much is slipping away now</span>
-                    </span>
-                  </div>
-                  <div class="numero">
-                    <span class="numero__valor" data-count="30" data-suffix="%">30%</span>
-                    <span class="numero__rotulo">
-                      <span class="i18n-pt">Margem: espaço real para melhorar</span
-                      ><span class="i18n-en" hidden>Headroom: real room to improve</span>
-                    </span>
-                  </div>
-                  <div class="numero">
-                    <span class="numero__valor" data-count="25" data-suffix="%">25%</span>
-                    <span class="numero__rotulo">
-                      <span class="i18n-pt">Relevância: peso na prova</span
-                      ><span class="i18n-en" hidden>Relevance: weight on your exam</span>
-                    </span>
-                  </div>
-                  <div class="numero">
-                    <span class="numero__valor" data-count="10" data-suffix="%">10%</span>
-                    <span class="numero__rotulo">
-                      <span class="i18n-pt">Alavanca: o que este assunto puxa junto</span
-                      ><span class="i18n-en" hidden>Leverage: what this subject pulls along</span>
-                    </span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="cartao cartao--contorno reveal" style="--atraso: 100ms">
-                <h3>
-                  <span class="i18n-pt">Margem não é “1 menos domínio”</span>
-                  <span class="i18n-en" hidden>Headroom isn't “1 minus mastery”</span>
-                </h3>
-                <p>
-                  <span class="i18n-pt">
-                    Se fosse, o motor mandaria você sempre para o assunto que você menos sabe, onde
-                    o retorno por minuto é o pior possível. O pico fica em torno de 45% de domínio:
-                    já dá pé, e ainda há muito a ganhar.
-                  </span>
-                  <span class="i18n-en" hidden>
-                    If it were, the engine would always send you to the subject you know least,
-                    where the return per minute is the worst possible. The peak sits around 45%
-                    mastery: you already have footing, and there's still plenty to gain.
-                  </span>
-                </p>
-              </div>
-
-              <div class="cartao cartao--contorno reveal" style="--atraso: 200ms">
-                <h3>
-                  <span class="i18n-pt">O plano cabe no tempo que você tem</span>
-                  <span class="i18n-en" hidden>The plan fits the time you have</span>
-                </h3>
-                <p>
-                  <span class="i18n-pt">
-                    Diga quantos minutos e o motor devolve a sessão que cabe neles, com a mesma
-                    priorização cortada no orçamento. Uma lista de 40 questões para 20 minutos não é
-                    plano, é promessa quebrada.
-                  </span>
-                  <span class="i18n-en" hidden>
-                    Say how many minutes and the engine returns the session that fits, with the
-                    same prioritization cut to the budget. A list of 40 questions for 20 minutes
-                    isn't a plan, it's a broken promise.
-                  </span>
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="citacao reveal" style="--atraso: 120ms; margin-top: var(--gap-secao)">
-            <p>
-              <span class="i18n-pt">Toda recomendação nasce do GLEX.</span>
-              <span class="i18n-en" hidden>Every recommendation is born from GLEX.</span>
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===================== PREVISÃO DE PROVA ===================== -->
       <section class="secao" id="previsao" aria-labelledby="titulo-previsao">
         <div class="shell">
           <div class="cabecalho-secao reveal">
-            <p class="eyebrow">Exam prediction</p>
-            <h2 id="titulo-previsao">
-              <span class="i18n-pt">“Se a prova fosse hoje”, com faixa no lugar de promessa.</span>
-              <span class="i18n-en" hidden>“If the exam were today,” with a range instead of a promise.</span>
-            </h2>
-            <p class="lead">
-              <span class="i18n-pt">
-                Um número de nota prevista é a coisa mais fácil de acreditar e a mais fácil de
-                errar. Três decisões seguram a estimativa: a composição vem do acervo real daquela
-                prova, o resultado é sempre um intervalo, e a cobertura volta junto.
-              </span>
-              <span class="i18n-en" hidden>
-                A predicted score is the easiest number to believe and the easiest one to get
-                wrong. Three decisions keep the estimate honest: composition comes from that exam's
-                real archive, the result is always a range, and coverage comes back with it.
-              </span>
-            </p>
+            <p class="eyebrow"><span class="i18n-pt">Previsão de nota</span><span class="i18n-en" hidden>Score estimate</span></p>
+            <h2 id="titulo-previsao"><span class="i18n-pt">Se a prova fosse hoje</span><span class="i18n-en" hidden>If the exam were today</span></h2>
+            <p class="lead"><span class="i18n-pt">O GLEX monta uma simulação com a proporção de assuntos das provas anteriores e estima uma faixa de nota.</span><span class="i18n-en" hidden>GLEX builds a simulation with the same mix of topics as past exams and estimates a score range.</span></p>
           </div>
-
           <div class="moldura reveal" style="margin-top: 3.5rem" data-brilho>
             <div class="cartao-profundidade painel">
               <div class="cartao-brilho-hover" aria-hidden="true"></div>
               <div class="painel__topo">
-                <span class="painel__pulso">
-                  <span class="i18n-pt">Simulação de prova</span
-                  ><span class="i18n-en" hidden>Exam simulation</span>
-                </span>
-                <span
-                  ><span class="i18n-pt">100 questões</span
-                  ><span class="i18n-en" hidden>100 questions</span></span
-                >
+                <span class="painel__pulso"><span class="i18n-pt">Simulação</span><span class="i18n-en" hidden>Simulation</span></span>
+                <span><span class="i18n-pt">exemplo</span><span class="i18n-en" hidden>example</span></span>
               </div>
-
               <div class="numeros numeros--painel" style="margin-top: 1.5rem">
                 <div class="numero">
-                  <span class="numero__valor">68,4%</span>
-                  <span class="numero__rotulo">
-                    Expected score:
-                    <span class="i18n-pt">a nota mais provável</span
-                    ><span class="i18n-en" hidden>the most likely score</span>
-                  </span>
+                  <span class="numero__valor"><span class="i18n-pt">61 a 75%</span><span class="i18n-en" hidden>61 to 75%</span></span>
+                  <span class="numero__rotulo"><span class="i18n-pt">sua nota deve ficar nesta faixa</span><span class="i18n-en" hidden>your score should land in this range</span></span>
                 </div>
                 <div class="numero">
-                  <span class="numero__valor">
-                    <span class="i18n-pt">61,2 a 75,1%</span
-                    ><span class="i18n-en" hidden>61.2 to 75.1%</span>
-                  </span>
-                  <span class="numero__rotulo">
-                    Confidence interval:
-                    <span class="i18n-pt">a faixa em que ela deve cair</span
-                    ><span class="i18n-en" hidden>the range it should fall in</span>
-                  </span>
-                </div>
-                <div class="numero">
-                  <span class="numero__valor" data-count="72" data-suffix="%">72%</span>
-                  <span class="numero__rotulo">
-                    Coverage:
-                    <span class="i18n-pt">a fatia da prova com evidência sua</span
-                    ><span class="i18n-en" hidden>the slice of the exam with evidence on you</span>
-                  </span>
-                </div>
-                <div class="numero">
-                  <span class="numero__valor" data-count="38" data-suffix="%">38%</span>
-                  <span class="numero__rotulo">
-                    Target probability:
-                    <span class="i18n-pt">chance de bater a sua meta</span
-                    ><span class="i18n-en" hidden>chance of hitting your target</span>
-                  </span>
+                  <span class="numero__valor">72%</span>
+                  <span class="numero__rotulo"><span class="i18n-pt">da prova é sobre assuntos que você já praticou</span><span class="i18n-en" hidden>of the exam covers topics you've practiced</span></span>
                 </div>
               </div>
-
-              <div class="painel__rodape" style="align-items: flex-start">
-                <span
-                  ><span class="i18n-pt">Sempre junto do número</span
-                  ><span class="i18n-en" hidden>Always next to the number</span></span
-                >
-                <span style="max-width: 44ch; text-align: right">
-                  <span class="i18n-pt">
-                    Estimativa estatística a partir do seu histórico.
-                    <strong>Não é previsão de resultado.</strong> Ela melhora conforme você responde
-                    mais questões dos assuntos que caem nesta prova.
-                  </span>
-                  <span class="i18n-en" hidden>
-                    A statistical estimate from your own history.
-                    <strong>It's not a prediction of the outcome.</strong> It improves as you answer
-                    more questions on the subjects this exam covers.
-                  </span>
-                </span>
+              <div class="painel__rodape">
+                <span><span class="i18n-pt">É uma estimativa, sem garantia de resultado. Ela melhora conforme você pratica.</span><span class="i18n-en" hidden>It's an estimate, with no guarantee of the result. It improves as you practice.</span></span>
               </div>
             </div>
           </div>
-
-          <div class="grade grade--3" style="margin-top: 1rem">
+        </div>
+      </section>
+      <section class="secao" id="listas" aria-labelledby="titulo-listas">
+        <div class="shell">
+          <div class="cabecalho-secao reveal">
+            <p class="eyebrow"><span class="i18n-pt">Listas prontas</span><span class="i18n-en" hidden>Ready-made lists</span></p>
+            <h2 id="titulo-listas"><span class="i18n-pt">Questões separadas para você</span><span class="i18n-en" hidden>Questions picked for you</span></h2>
+            <p class="lead"><span class="i18n-pt">As listas se atualizam sozinhas cada vez que você abre.</span><span class="i18n-en" hidden>The lists update themselves every time you open them.</span></p>
+          </div>
+          <div class="grade grade--3" style="margin-top: 3.5rem">
             <div class="cartao cartao--contorno reveal">
-              <h3>
-                <span class="i18n-pt">A prova é medida, não imaginada</span
-                ><span class="i18n-en" hidden>The exam is measured, not imagined</span>
-              </h3>
-              <p>
-                <span class="i18n-pt">
-                  A distribuição de assuntos sai das questões reais daquela banca que já estão no
-                  banco. Se historicamente 12% é clínica médica, a simulação tem 12% de clínica
-                  médica.
-                </span>
-                <span class="i18n-en" hidden>
-                  The subject distribution comes from that board's real questions already in the
-                  bank. If 12% has historically been internal medicine, the simulation has 12%
-                  internal medicine.
-                </span>
-              </p>
+              <h3><span class="i18n-pt">As que você errou</span><span class="i18n-en" hidden>The ones you got wrong</span></h3>
+              <p><span class="i18n-pt">Saem da lista quando você acerta.</span><span class="i18n-en" hidden>They leave the list once you get them right.</span></p>
             </div>
-            <div class="cartao cartao--contorno reveal" style="--atraso: 80ms">
-              <h3>
-                <span class="i18n-pt">Assunto sem histórico entra marcado</span
-                ><span class="i18n-en" hidden>A subject with no history enters flagged</span>
-              </h3>
-              <p>
-                <span class="i18n-pt">
-                  O que o motor não conhece entra com o seu nível geral, levemente penalizado, e
-                  declarado como inferido. Nunca disfarçado de conhecido.
-                </span>
-                <span class="i18n-en" hidden>
-                  What the engine doesn't know about enters at your general level, slightly
-                  penalized, and declared as inferred. Never disguised as known.
-                </span>
-              </p>
+            <div class="cartao cartao--contorno reveal">
+              <h3><span class="i18n-pt">As que você pode esquecer</span><span class="i18n-en" hidden>The ones you may forget</span></h3>
+              <p><span class="i18n-pt">Para revisar antes que aconteça.</span><span class="i18n-en" hidden>So you can review before it happens.</span></p>
             </div>
-            <div class="cartao cartao--contorno reveal" style="--atraso: 160ms">
-              <h3>
-                <span class="i18n-pt">Crítico é onde você mais perde questão</span
-                ><span class="i18n-en" hidden>Critical is where you lose the most points</span>
-              </h3>
-              <p>
-                <span class="i18n-pt">
-                  Não é a menor taxa de acerto. Um assunto de 40% que vale 1% da prova custa menos
-                  que um de 65% que vale 20%, e é o segundo que aparece no topo.
-                </span>
-                <span class="i18n-en" hidden>
-                  It's not the lowest accuracy rate. A 40%-accuracy subject worth 1% of the exam
-                  costs less than a 65%-accuracy one worth 20%, and it's the second one that shows
-                  up at the top.
-                </span>
-              </p>
+            <div class="cartao cartao--contorno reveal">
+              <h3><span class="i18n-pt">As que mais valem agora</span><span class="i18n-en" hidden>The most useful ones right now</span></h3>
+              <p><span class="i18n-pt">Escolhidas para o tempo que você tem.</span><span class="i18n-en" hidden>Chosen for the time you have.</span></p>
             </div>
           </div>
         </div>
       </section>
-
-      <!-- ===================== IA EXPLICÁVEL ===================== -->
-      <section class="secao" id="explicavel" aria-labelledby="titulo-explicavel">
+      <section class="secao" id="memoria" aria-labelledby="titulo-memoria">
         <div class="shell">
           <div class="cabecalho-secao reveal">
-            <p class="eyebrow">Explainable intelligence</p>
-            <h2 id="titulo-explicavel">
-              <span class="i18n-pt">
-                Nenhuma frase é escrita por IA. Cada uma é acionada por um número.
-              </span>
-              <span class="i18n-en" hidden>
-                No sentence is written by AI. Each one is triggered by a number.
-              </span>
-            </h2>
-            <p class="lead">
-              <span class="i18n-pt">
-                Parece o caso óbvio de usar um modelo generativo: “escreva um parágrafo simpático
-                explicando a recomendação”. É exatamente o caso em que não se deve. Um texto gerado
-                vai, mais cedo ou mais tarde, dizer “você vem melhorando” para quem vem piorando, e
-                <strong>explicação errada é pior que nenhuma</strong>.
-              </span>
-              <span class="i18n-en" hidden>
-                It looks like the obvious case for a generative model: "write a friendly paragraph
-                explaining the recommendation." It's exactly the case where you shouldn't. A
-                generated text will, sooner or later, say "you're improving" to someone who's
-                getting worse, and <strong>a wrong explanation is worse than none</strong>.
-              </span>
-            </p>
+            <p class="eyebrow"><span class="i18n-pt">Sua memória</span><span class="i18n-en" hidden>Your memory</span></p>
+            <h2 id="titulo-memoria"><span class="i18n-pt">Veja o que está ficando para trás</span><span class="i18n-en" hidden>See what's slipping behind</span></h2>
+            <p class="lead"><span class="i18n-pt">Os gráficos mostram quando revisar e em quais áreas você está mais firme.</span><span class="i18n-en" hidden>The charts show when to review and which areas you're strongest in.</span></p>
           </div>
-
-          <div class="definicoes">
-            <div class="definicao reveal">
-              <p class="definicao__codigo">Memory decay</p>
-              <p class="definicao__texto">
-                <span class="i18n-pt">
-                  Você dominou o assunto, parou de tocar nele e a chance de lembrar hoje já caiu.
-                  Revisar agora recupera muito em pouco tempo.
-                </span>
-                <span class="i18n-en" hidden>
-                  You mastered the subject, stopped touching it, and the chance you remember it
-                  today has already dropped. Reviewing now recovers a lot in very little time.
-                </span>
-              </p>
-              <p class="definicao__condicao">
-                <span class="i18n-pt">domínio menos retenção ≥ 20 pontos</span
-                ><span class="i18n-en" hidden>mastery minus retention ≥ 20 points</span>
-              </p>
-            </div>
-            <div class="definicao reveal">
-              <p class="definicao__codigo">Recurring difficulty</p>
-              <p class="definicao__texto">
-                <span class="i18n-pt">
-                  Não foi um erro isolado: as últimas respostas do assunto vêm abaixo do seu próprio
-                  histórico. Quando a queda é recente, a frase diz isso também.
-                </span>
-                <span class="i18n-en" hidden>
-                  It wasn't an isolated mistake: the subject's most recent answers are below your
-                  own history. When the drop is recent, the sentence says that too.
-                </span>
-              </p>
-              <p class="definicao__condicao">
-                <span class="i18n-pt">acerto recente &lt; 60% com 5 respostas ou mais</span
-                ><span class="i18n-en" hidden>recent accuracy &lt; 60% with 5 or more answers</span>
-              </p>
-            </div>
-            <div class="definicao reveal">
-              <p class="definicao__codigo">Knowledge gap</p>
-              <p class="definicao__texto">
-                <span class="i18n-pt">
-                  O ponto de maior retorno: você já tem base e ainda há muito a ganhar. Ali uma hora
-                  rende mais do que num assunto dominado ou num que começaria do zero.
-                </span>
-                <span class="i18n-en" hidden>
-                  The point of highest return: you already have a base and there's still a lot to
-                  gain. One hour there pays off more than on a subject you've mastered or one you'd
-                  start from zero.
-                </span>
-              </p>
-              <p class="definicao__condicao">
-                <span class="i18n-pt">domínio entre 30% e 65%</span
-                ><span class="i18n-en" hidden>mastery between 30% and 65%</span>
-              </p>
-            </div>
-            <div class="definicao reveal">
-              <p class="definicao__codigo">Exam relevance</p>
-              <p class="definicao__texto">
-                <span class="i18n-pt">
-                  Há prova marcada e este conteúdo faz parte dela. A menos de duas semanas, o
-                  calendário domina qualquer outra consideração.
-                </span>
-                <span class="i18n-en" hidden>
-                  There's an exam scheduled and this content is part of it. Under two weeks out,
-                  the calendar dominates every other consideration.
-                </span>
-              </p>
-              <p class="definicao__condicao">
-                <span class="i18n-pt">prova em 14 dias ou menos</span
-                ><span class="i18n-en" hidden>exam in 14 days or fewer</span>
-              </p>
-            </div>
-            <div class="definicao reveal">
-              <p class="definicao__codigo">High recurrence</p>
-              <p class="definicao__texto">
-                <span class="i18n-pt">
-                  O assunto aparece com frequência nas questões de prova do banco. Alta recorrência
-                  medida no acervo, não opinada.
-                </span>
-                <span class="i18n-en" hidden>
-                  The subject shows up often in the bank's exam questions. High recurrence measured
-                  from the archive, not opined.
-                </span>
-              </p>
-              <p class="definicao__condicao">
-                <span class="i18n-pt">5% ou mais das questões do acervo</span
-                ><span class="i18n-en" hidden>5% or more of the archive's questions</span>
-              </p>
-            </div>
-            <div class="definicao reveal">
-              <p class="definicao__codigo">Expected gain</p>
-              <p class="definicao__texto">
-                <span class="i18n-pt">
-                  Assuntos vizinhos também vão mal. Eles compartilham base, então consolidar este
-                  tende a puxar os outros junto, e isso entra explicitamente no ganho.
-                </span>
-                <span class="i18n-en" hidden>
-                  Neighboring subjects are also struggling. They share a base, so consolidating this
-                  one tends to pull the others along, and that enters the gain calculation
-                  explicitly.
-                </span>
-              </p>
-              <p class="definicao__condicao">
-                <span class="i18n-pt">eixos irmãos fracos na mesma disciplina</span
-                ><span class="i18n-en" hidden>weak sibling axes in the same discipline</span>
-              </p>
-            </div>
-            <div class="definicao reveal">
-              <p class="definicao__codigo">Low confidence</p>
-              <p class="definicao__texto">
-                <span class="i18n-pt">
-                  Dito na cara, não escondido: com poucas respostas suas no assunto, a recomendação
-                  avisa que a leitura ainda é provisória.
-                </span>
-                <span class="i18n-en" hidden>
-                  Said plainly, not hidden: with few answers of yours on the subject, the
-                  recommendation warns that the reading is still provisional.
-                </span>
-              </p>
-              <p class="definicao__condicao">
-                <span class="i18n-pt">confiança &lt; 35%</span
-                ><span class="i18n-en" hidden>confidence &lt; 35%</span>
-              </p>
-            </div>
-          </div>
-
-          <p class="nota reveal" style="margin-top: 2rem">
-            <span class="i18n-pt">
-              Se a condição não vale, a frase não aparece. É o que garante que a explicação nunca
-              afirme algo que os seus dados não sustentam. Quando não há motivo forte nenhum, o
-              motor diz que a recomendação é genérica em vez de inventar um.
-            </span>
-            <span class="i18n-en" hidden>
-              If the condition doesn't hold, the sentence doesn't show up. That's what guarantees
-              the explanation never states something your data doesn't support. When there's no
-              strong reason at all, the engine says the recommendation is generic instead of
-              inventing one.
-            </span>
-          </p>
-        </div>
-      </section>
-
-      <!-- ===================== LEARNING ANALYTICS ===================== -->
-      <section class="secao" id="analytics" aria-labelledby="titulo-analytics">
-        <div class="shell">
-          <div class="cabecalho-secao reveal">
-            <p class="eyebrow">Learning analytics</p>
-            <h2 id="titulo-analytics">
-              <span class="i18n-pt">O mesmo estado, lido de seis ângulos.</span>
-              <span class="i18n-en" hidden>The same state, read from six angles.</span>
-            </h2>
-            <p class="lead">
-              <span class="i18n-pt">
-                Tudo abaixo é leitura da mesma identidade de conhecimento, não seis métricas
-                independentes que podem discordar entre si. Por isso o radar, a linha do tempo e a
-                recomendação nunca contam histórias diferentes.
-              </span>
-              <span class="i18n-en" hidden>
-                Everything below is a reading of the same knowledge identity, not six independent
-                metrics that can disagree with each other. That's why the radar, the timeline, and
-                the recommendation never tell different stories.
-              </span>
-            </p>
-          </div>
-
           <div class="grade grade--2 grade--topo" style="margin-top: 3.5rem">
             <div class="cartao cartao-profundidade-suave reveal" data-brilho>
               <div class="cartao-brilho-hover" aria-hidden="true"></div>
@@ -3197,9 +1657,9 @@
                 <svg
                   viewBox="0 0 320 150"
                   role="img"
-                  aria-label="Curva de retenção caindo ao longo de 30 dias e cruzando o limiar de revisão por volta do 12º dia."
-                  data-label-pt="Curva de retenção caindo ao longo de 30 dias e cruzando o limiar de revisão por volta do 12º dia."
-                  data-label-en="Retention curve dropping over 30 days, crossing the review threshold around day 12."
+                  aria-label="Gráfico da memória caindo ao longo de 30 dias até passar do ponto de revisão, perto da metade do período."
+                  data-label-pt="Gráfico da memória caindo ao longo de 30 dias até passar do ponto de revisão, perto da metade do período."
+                  data-label-en="Chart of memory fading over 30 days, passing the review point about halfway through."
                 >
                   <line class="traco-grade" x1="28" y1="12" x2="308" y2="12" />
                   <line class="traco-grade" x1="28" y1="56" x2="308" y2="56" />
@@ -3236,30 +1696,18 @@
                     <tspan class="i18n-pt">30 dias</tspan><tspan class="i18n-en" hidden>30 days</tspan>
                   </text>
                 </svg>
-                <figcaption class="figura__legenda">
-                  <span class="i18n-pt">
-                    Retention curve: a chance de lembrar cai com o tempo. O motor marca o dia em que
-                    ela cruza o limiar e transforma “revise cardiologia” em “revise nos próximos 4
-                    dias”.
-                  </span>
-                  <span class="i18n-en" hidden>
-                    Retention curve: the chance of remembering drops with time. The engine marks the
-                    day it crosses the threshold and turns "review cardiology" into "review in the
-                    next 4 days."
-                  </span>
-                </figcaption>
+                <figcaption class="figura__legenda"><span class="i18n-pt">A chance de lembrar cai com o tempo. Quando chega à linha pontilhada, é hora de revisar.</span><span class="i18n-en" hidden>The chance of remembering drops over time. When it reaches the dotted line, it's time to review.</span></figcaption>
               </figure>
             </div>
-
-            <div class="cartao cartao-profundidade-suave reveal" style="--atraso: 120ms" data-brilho>
+            <div class="cartao cartao-profundidade-suave reveal" data-brilho>
               <div class="cartao-brilho-hover" aria-hidden="true"></div>
               <figure class="figura">
                 <svg
                   viewBox="0 0 320 150"
                   role="img"
-                  aria-label="Radar de competências com seis eixos, mostrando o perfil de retenção do estudante."
-                  data-label-pt="Radar de competências com seis eixos, mostrando o perfil de retenção do estudante."
-                  data-label-en="Competency radar with six axes, showing the student's retention profile."
+                  aria-label="Gráfico com seis áreas, mostrando o quanto o estudante lembra de cada uma."
+                  data-label-pt="Gráfico com seis áreas, mostrando o quanto o estudante lembra de cada uma."
+                  data-label-en="Chart with six areas, showing how much the student remembers in each."
                 >
                   <g transform="translate(160 75)">
                     <polygon
@@ -3317,767 +1765,9 @@
                     ><tspan class="i18n-en" hidden>Pharma</tspan>
                   </text>
                 </svg>
-                <figcaption class="figura__legenda">
-                  <span class="i18n-pt">
-                    Knowledge map: o mesmo estado projetado por dimensão. Um eixo com evidência
-                    insuficiente não vira “fraco”. Ele aparece como o que é, uma lacuna de dados.
-                  </span>
-                  <span class="i18n-en" hidden>
-                    Knowledge map: the same state projected by dimension. An axis with insufficient
-                    evidence doesn't turn into "weak." It shows up as what it is, a data gap.
-                  </span>
-                </figcaption>
+                <figcaption class="figura__legenda"><span class="i18n-pt">O quanto você lembra em cada grande área. Quanto mais longe do centro, melhor.</span><span class="i18n-en" hidden>How much you remember in each major area. The farther from the center, the better.</span></figcaption>
               </figure>
             </div>
-          </div>
-
-          <div class="grade grade--3" style="margin-top: 1rem">
-            <div class="cartao cartao--contorno reveal">
-              <p class="cartao__codigo">Radar</p>
-              <p>
-                <span class="i18n-pt"
-                  >Seu perfil por disciplina e por competência, sempre pela retenção de agora.</span
-                >
-                <span class="i18n-en" hidden
-                  >Your profile by discipline and competency, always by today's retention.</span
-                >
-              </p>
-            </div>
-            <div class="cartao cartao--contorno reveal" style="--atraso: 60ms">
-              <p class="cartao__codigo">Timeline</p>
-              <p>
-                <span class="i18n-pt"
-                  >A evolução por período: o que subiu, o que caiu e desde quando.</span
-                >
-                <span class="i18n-en" hidden
-                  >Evolution over time: what went up, what went down, and since when.</span
-                >
-              </p>
-            </div>
-            <div class="cartao cartao--contorno reveal" style="--atraso: 120ms">
-              <p class="cartao__codigo">Knowledge map</p>
-              <p>
-                <span class="i18n-pt"
-                  >O mapa completo, dimensão por dimensão, com o número de observações de cada
-                  eixo.</span
-                >
-                <span class="i18n-en" hidden
-                  >The full map, dimension by dimension, with the number of observations per
-                  axis.</span
-                >
-              </p>
-            </div>
-            <div class="cartao cartao--contorno reveal">
-              <p class="cartao__codigo">Strengths</p>
-              <p>
-                <span class="i18n-pt"
-                  >Onde a retenção é alta com evidência suficiente para o motor afirmar isso.</span
-                >
-                <span class="i18n-en" hidden
-                  >Where retention is high with enough evidence for the engine to state it.</span
-                >
-              </p>
-            </div>
-            <div class="cartao cartao--contorno reveal" style="--atraso: 60ms">
-              <p class="cartao__codigo">Weaknesses</p>
-              <p>
-                <span class="i18n-pt"
-                  >Onde a retenção é baixa, e apenas onde há dados para sustentar o
-                  diagnóstico.</span
-                >
-                <span class="i18n-en" hidden
-                  >Where retention is low, and only where there's data to back the diagnosis.</span
-                >
-              </p>
-            </div>
-            <div class="cartao cartao--contorno reveal" style="--atraso: 120ms">
-              <p class="cartao__codigo">Retention curve</p>
-              <p>
-                <span class="i18n-pt"
-                  >O esquecimento projetado sobre o presente, por eixo e para a memória como um
-                  todo.</span
-                >
-                <span class="i18n-en" hidden
-                  >Forgetting projected onto the present, per axis and for memory as a whole.</span
-                >
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===================== LISTAS INTELIGENTES ===================== -->
-      <section class="secao" id="listas" aria-labelledby="titulo-listas">
-        <div class="shell">
-          <div class="cabecalho-secao reveal">
-            <p class="eyebrow">Smart question lists</p>
-            <h2 id="titulo-listas">
-              <span class="i18n-pt">Listas inteligentes são consultas, não coleções.</span>
-              <span class="i18n-en" hidden>Smart lists are queries, not collections.</span>
-            </h2>
-            <p class="lead">
-              <span class="i18n-pt">
-                “Questões que você errou” não é um conjunto. É uma pergunta feita ao modelo de
-                conhecimento. Salva como lista fixa, amanhã já estaria errada: você acertou duas,
-                errou outras três, e ela continuaria mostrando o retrato de ontem.
-                <strong>Cada lista é resolvida no instante em que você abre.</strong>
-              </span>
-              <span class="i18n-en" hidden>
-                "Questions you got wrong" isn't a set. It's a question asked to the knowledge model.
-                Saved as a fixed list, it would already be wrong tomorrow: you got two right, got
-                three others wrong, and it would keep showing yesterday's picture.
-                <strong>Every list is resolved the instant you open it.</strong>
-              </span>
-            </p>
-          </div>
-
-          <div class="listas">
-            <div class="lista reveal">
-              <p class="lista__chave">erradas</p>
-              <p class="lista__nome">
-                <span class="i18n-pt">Questões que você errou</span
-                ><span class="i18n-en" hidden>Questions you got wrong</span>
-              </p>
-              <p>
-                <span class="i18n-pt"
-                  >As que você errou na última vez que respondeu. Acertar depois tira a questão
-                  daqui, sozinho.</span
-                >
-                <span class="i18n-en" hidden
-                  >The ones you got wrong the last time you answered. Getting it right later takes
-                  the question off this list on its own.</span
-                >
-              </p>
-            </div>
-            <div class="lista reveal" style="--atraso: 60ms">
-              <p class="lista__chave">vai_esquecer</p>
-              <p class="lista__nome">
-                <span class="i18n-pt">Você provavelmente vai esquecer</span
-                ><span class="i18n-en" hidden>You'll probably forget this</span>
-              </p>
-              <p>
-                <span class="i18n-pt"
-                  >A lista que só existe por causa do modelo cognitivo. Nenhuma consulta sobre
-                  acerto e erro consegue produzi-la, porque “vou esquecer” não é fato do
-                  passado.</span
-                >
-                <span class="i18n-en" hidden
-                  >The list that only exists because of the cognitive model. No query about right
-                  and wrong can produce it, because "I'm going to forget" isn't a fact about the
-                  past.</span
-                >
-              </p>
-            </div>
-            <div class="lista reveal" style="--atraso: 120ms">
-              <p class="lista__chave">maior_impacto</p>
-              <p class="lista__nome">
-                <span class="i18n-pt">Maior impacto agora</span
-                ><span class="i18n-en" hidden>Highest impact right now</span>
-              </p>
-              <p>
-                <span class="i18n-pt"
-                  >Onde o motor calcula o maior ganho de aprendizagem para o seu momento.</span
-                >
-                <span class="i18n-en" hidden
-                  >Where the engine calculates the highest learning gain for your moment.</span
-                >
-              </p>
-            </div>
-            <div class="lista reveal">
-              <p class="lista__chave">revisao</p>
-              <p class="lista__nome">
-                <span class="i18n-pt">Na sua revisão, vencidas</span
-                ><span class="i18n-en" hidden>Overdue in your review</span>
-              </p>
-              <p>
-                <span class="i18n-pt"
-                  >Questões que você mandou para a revisão e cujo cartão já venceu.</span
-                >
-                <span class="i18n-en" hidden
-                  >Questions you sent to review whose card is already overdue.</span
-                >
-              </p>
-            </div>
-            <div class="lista reveal" style="--atraso: 60ms">
-              <p class="lista__chave">alta_recorrencia</p>
-              <p class="lista__nome">
-                <span class="i18n-pt">Alta recorrência em provas</span
-                ><span class="i18n-en" hidden>High recurrence in exams</span>
-              </p>
-              <p>
-                <span class="i18n-pt">Os assuntos que mais aparecem nas provas reais do banco.</span>
-                <span class="i18n-en" hidden
-                  >The subjects that show up most in the bank's real exams.</span
-                >
-              </p>
-            </div>
-            <div class="lista reveal" style="--atraso: 120ms">
-              <p class="lista__chave">tempo:30</p>
-              <p class="lista__nome">
-                <span class="i18n-pt">Sessão de 30 minutos</span
-                ><span class="i18n-en" hidden>30-minute session</span>
-              </p>
-              <p>
-                <span class="i18n-pt">
-                  A mesma priorização de maior impacto, cortada no orçamento de tempo. Priorizar
-                  diferente aqui seria o motor discordando de si mesmo por causa do relógio.
-                </span>
-                <span class="i18n-en" hidden>
-                  The same highest-impact prioritization, cut to the time budget. Prioritizing
-                  differently here would be the engine disagreeing with itself over the clock.
-                </span>
-              </p>
-            </div>
-            <div class="lista reveal">
-              <p class="lista__chave">semelhantes</p>
-              <p class="lista__nome">
-                <span class="i18n-pt">Semelhantes às que você errou</span
-                ><span class="i18n-en" hidden>Similar to the ones you got wrong</span>
-              </p>
-              <p>
-                <span class="i18n-pt">Questões inéditas dos mesmos assuntos em que você tropeçou.</span>
-                <span class="i18n-en" hidden
-                  >Unseen questions from the same subjects you stumbled on.</span
-                >
-              </p>
-            </div>
-            <div class="lista reveal" style="--atraso: 60ms">
-              <p class="lista__chave">consolidar</p>
-              <p class="lista__nome">
-                <span class="i18n-pt">Consolidar os pontos fracos</span
-                ><span class="i18n-en" hidden>Consolidate weak points</span>
-              </p>
-              <p>
-                <span class="i18n-pt">Questões novas dos assuntos em que seu domínio é mais baixo.</span>
-                <span class="i18n-en" hidden
-                  >New questions from the subjects where your mastery is lowest.</span
-                >
-              </p>
-            </div>
-            <div class="lista reveal" style="--atraso: 120ms">
-              <p class="lista__chave">dificeis</p>
-              <p class="lista__nome">
-                <span class="i18n-pt">Questões difíceis</span
-                ><span class="i18n-en" hidden>Hard questions</span>
-              </p>
-              <p>
-                <span class="i18n-pt">As classificadas como difíceis no banco compartilhado.</span>
-                <span class="i18n-en" hidden
-                  >The ones classified as hard in the shared question bank.</span
-                >
-              </p>
-            </div>
-          </div>
-
-          <p class="nota reveal" style="margin-top: 2rem">
-            <span class="i18n-pt">
-              Quem quiser congelar o retrato de hoje materializa a lista: ela vira uma lista manual,
-              sua, editável. Listas vazias continuam aparecendo, porque “você não tem erros
-              pendentes” também é informação.
-            </span>
-            <span class="i18n-en" hidden>
-              Anyone who wants to freeze today's picture materializes the list: it becomes a manual
-              list, yours, editable. Empty lists keep showing up, because "you have no pending
-              mistakes" is information too.
-            </span>
-          </p>
-        </div>
-      </section>
-
-      <!-- ===================== ARQUITETURA ===================== -->
-      <section class="secao" id="arquitetura" aria-labelledby="titulo-arquitetura">
-        <div class="shell">
-          <div class="cabecalho-secao reveal">
-            <p class="eyebrow">Architecture</p>
-            <h2 id="titulo-arquitetura">
-              <span class="i18n-pt">Uma direção só, do fato à decisão.</span>
-              <span class="i18n-en" hidden>One direction only, from fact to decision.</span>
-            </h2>
-            <p class="lead">
-              <span class="i18n-pt">
-                Cada camada consome a anterior e não conhece as de cima. Dá para trocar o modelo de
-                conhecimento sem tocar em nenhuma tela, e site e aplicativo nunca divergem, porque
-                nenhuma conta é feita neles: os dois só exibem o que o motor calculou.
-              </span>
-              <span class="i18n-en" hidden>
-                Each layer consumes the one before it and knows nothing about the ones above. The
-                knowledge model can be swapped without touching a single screen, and website and
-                app never diverge, because no math happens in them: both just display what the
-                engine calculated.
-              </span>
-            </p>
-          </div>
-
-          <div class="cartao-profundidade arquitetura reveal" data-brilho>
-            <div class="cartao-brilho-hover" aria-hidden="true"></div>
-            <!-- O elo fica DENTRO do <li> de propósito: como item próprio da
-                 lista, ele faria o leitor de tela anunciar 17 itens numa
-                 arquitetura de 8 camadas. -->
-            <ol class="diagrama">
-              <li class="diagrama__item">
-                <div class="diagrama__no">
-                  <strong>Learning Events</strong>
-                  <span
-                    ><span class="i18n-pt">o registro do que você fez, intocado</span
-                    ><span class="i18n-en" hidden>the record of what you did, untouched</span></span
-                  >
-                </div>
-                <span class="diagrama__elo" aria-hidden="true"></span>
-              </li>
-              <li class="diagrama__item">
-                <div class="diagrama__no">
-                  <strong>Knowledge States</strong>
-                  <span
-                    ><span class="i18n-pt">a estimativa por eixo, reescrita a cada resposta</span
-                    ><span class="i18n-en" hidden
-                      >the estimate per axis, rewritten with every answer</span
-                    ></span
-                  >
-                </div>
-                <span class="diagrama__elo" aria-hidden="true"></span>
-              </li>
-              <li class="diagrama__item">
-                <div class="diagrama__no">
-                  <strong>Digital Twin</strong>
-                  <span
-                    ><span class="i18n-pt">sua identidade de conhecimento, montada na hora</span
-                    ><span class="i18n-en" hidden
-                      >your knowledge identity, assembled on the spot</span
-                    ></span
-                  >
-                </div>
-                <span class="diagrama__elo" aria-hidden="true"></span>
-              </li>
-              <li class="diagrama__item">
-                <div class="diagrama__no">
-                  <strong>Learning Analytics</strong>
-                  <span
-                    ><span class="i18n-pt">radar, timeline, forças e fraquezas</span
-                    ><span class="i18n-en" hidden>radar, timeline, strengths and weaknesses</span
-                    ></span
-                  >
-                </div>
-                <span class="diagrama__elo" aria-hidden="true"></span>
-              </li>
-              <li class="diagrama__item">
-                <div class="diagrama__no">
-                  <strong>Recommendation Engine</strong>
-                  <span
-                    ><span class="i18n-pt">ganho esperado e o motivo</span
-                    ><span class="i18n-en" hidden>expected gain and the reasoning</span></span
-                  >
-                </div>
-                <span class="diagrama__elo" aria-hidden="true"></span>
-              </li>
-              <li class="diagrama__item">
-                <div class="diagrama__no">
-                  <strong>Prediction Engine</strong>
-                  <span
-                    ><span class="i18n-pt">simulação com intervalo</span
-                    ><span class="i18n-en" hidden>simulation with an interval</span></span
-                  >
-                </div>
-                <span class="diagrama__elo" aria-hidden="true"></span>
-              </li>
-              <li class="diagrama__item">
-                <div class="diagrama__no">
-                  <strong>Smart Lists</strong>
-                  <span
-                    ><span class="i18n-pt">regras resolvidas na hora</span
-                    ><span class="i18n-en" hidden>rules resolved on the spot</span></span
-                  >
-                </div>
-                <span class="diagrama__elo" aria-hidden="true"></span>
-              </li>
-              <li class="diagrama__item">
-                <div class="diagrama__no">
-                  <strong>Dashboard</strong>
-                  <span
-                    ><span class="i18n-pt">web e aplicativo, os mesmos números</span
-                    ><span class="i18n-en" hidden>web and app, the same numbers</span></span
-                  >
-                </div>
-              </li>
-            </ol>
-          </div>
-
-          <div class="grade grade--3" style="margin-top: 1rem">
-            <div class="cartao cartao--contorno reveal">
-              <h3>
-                <span class="i18n-pt">O motor nunca derruba o produto</span
-                ><span class="i18n-en" hidden>The engine never brings the product down</span>
-              </h3>
-              <p>
-                <span class="i18n-pt">
-                  Toda escrita do GLEX roda isolada e engole a própria falha. Responder uma questão
-                  não pode falhar porque a inteligência falhou, e há teste automatizado guardando
-                  exatamente isso.
-                </span>
-                <span class="i18n-en" hidden>
-                  Every write from GLEX runs isolated and swallows its own failure. Answering a
-                  question can't fail because the intelligence failed, and there's an automated
-                  test guarding exactly that.
-                </span>
-              </p>
-            </div>
-            <div class="cartao cartao--contorno reveal" style="--atraso: 80ms">
-              <h3>
-                <span class="i18n-pt">Nada existente depende dele</span
-                ><span class="i18n-en" hidden>Nothing that already exists depends on it</span>
-              </h3>
-              <p>
-                <span class="i18n-pt">
-                  Seu histórico, sua revisão e seu progresso funcionam igual com o motor desligado.
-                  GLEX só adiciona camada, nunca vira ponto único de falha.
-                </span>
-                <span class="i18n-en" hidden>
-                  Your history, your review, and your progress work the same with the engine turned
-                  off. GLEX only adds a layer, it never becomes a single point of failure.
-                </span>
-              </p>
-            </div>
-            <div class="cartao cartao--contorno reveal" style="--atraso: 160ms">
-              <h3>
-                <span class="i18n-pt">Preparado para evoluir</span
-                ><span class="i18n-en" hidden>Built to evolve</span>
-              </h3>
-              <p>
-                <span class="i18n-pt">
-                  O modelo de conhecimento é um contrato, não uma classe fixa. Trocar a estatística
-                  por um modelo treinado é registrar outra implementação, sem migrar dado e sem
-                  mexer em tela.
-                </span>
-                <span class="i18n-en" hidden>
-                  The knowledge model is a contract, not a fixed class. Swapping the statistical
-                  model for a trained one means registering another implementation, with no data
-                  migration and no screen changes.
-                </span>
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===================== GLOSSÁRIO ===================== -->
-      <section class="secao" id="glossario" aria-labelledby="titulo-glossario">
-        <div class="shell">
-          <div class="cabecalho-secao reveal">
-            <p class="eyebrow">
-              <span class="i18n-pt">Glossário</span><span class="i18n-en" hidden>Glossary</span>
-            </p>
-            <h2 id="titulo-glossario">
-              <span class="i18n-pt">Cada termo desta página, em português claro.</span>
-              <span class="i18n-en" hidden>Every term on this page, in plain English.</span>
-            </h2>
-            <p class="lead">
-              <span class="i18n-pt">
-                Os nomes técnicos ficam porque são os mesmos que aparecem no produto e na literatura
-                de ciência da aprendizagem. Nenhum deles precisa de curso para ser entendido.
-              </span>
-              <span class="i18n-en" hidden>
-                The technical names stay because they're the same ones used in the product and in
-                learning-science literature. None of them needs a course to understand.
-              </span>
-            </p>
-          </div>
-
-          <details class="saiba-mais reveal" style="margin-top: 3.5rem" open>
-            <summary>
-              <span>
-                <span class="i18n-pt">Ver as 13 definições</span>
-                <span class="i18n-en" hidden>See all 13 definitions</span>
-              </span>
-            </summary>
-            <div class="saiba-mais__corpo">
-              <div class="definicoes" style="margin-top: 0">
-            <div class="definicao reveal">
-              <p class="definicao__codigo">Learning event</p>
-              <p class="definicao__texto">
-                <span class="i18n-pt">
-                  Uma coisa que você fez, guardada como fato: qual questão, o que você marcou, se
-                  acertou, quanto tempo levou, se abriu a resolução. É a matéria-prima de tudo o
-                  mais.
-                </span>
-                <span class="i18n-en" hidden>
-                  Something you did, stored as a fact: which question, what you marked, whether you
-                  got it right, how long it took, whether you opened the explanation. It's the raw
-                  material for everything else.
-                </span>
-              </p>
-              <p class="definicao__condicao">
-                <span class="i18n-pt">o registro do que aconteceu</span
-                ><span class="i18n-en" hidden>the record of what happened</span>
-              </p>
-            </div>
-            <div class="definicao reveal">
-              <p class="definicao__codigo">
-                <span class="i18n-pt">Eixo</span><span class="i18n-en" hidden>Axis</span>
-              </p>
-              <p class="definicao__texto">
-                <span class="i18n-pt">
-                  Cada recorte pelo qual dá para medir conhecimento: uma disciplina, um assunto, uma
-                  competência, uma banca. Uma única questão atualiza vários eixos de uma vez, cada
-                  um com um peso diferente.
-                </span>
-                <span class="i18n-en" hidden>
-                  Any lens knowledge can be measured through: a discipline, a subject, a competency,
-                  an exam board. A single question updates several axes at once, each at a
-                  different weight.
-                </span>
-              </p>
-              <p class="definicao__condicao">
-                <span class="i18n-pt">por onde o motor mede você</span
-                ><span class="i18n-en" hidden>the lens the engine measures you through</span>
-              </p>
-            </div>
-            <div class="definicao reveal">
-              <p class="definicao__codigo">Mastery</p>
-              <p class="definicao__texto">
-                <span class="i18n-pt">
-                  A chance de você dominar aquele assunto, na leitura do motor. Não é o seu
-                  percentual de acerto: acertar entre cinco alternativas pode ter sido sorte, e o
-                  mastery desconta isso.
-                </span>
-                <span class="i18n-en" hidden>
-                  The chance you master that subject, in the engine's reading. It's not your
-                  accuracy percentage: getting a five-option question right could've been luck, and
-                  mastery discounts that.
-                </span>
-              </p>
-              <p class="definicao__condicao">
-                <span class="i18n-pt">o quanto você aprendeu</span
-                ><span class="i18n-en" hidden>how much you've learned</span>
-              </p>
-            </div>
-            <div class="definicao reveal">
-              <p class="definicao__codigo">Retention</p>
-              <p class="definicao__texto">
-                <span class="i18n-pt">
-                  O mastery já descontado o esquecimento, ou seja, a chance de você acertar aquilo
-                  agora. É este número, e não o acerto histórico, que classifica um assunto de muito
-                  forte a muito fraco.
-                </span>
-                <span class="i18n-en" hidden>
-                  Mastery with forgetting already subtracted, meaning the chance you'd get it right
-                  now. It's this number, not historical accuracy, that rates a subject from very
-                  strong to very weak.
-                </span>
-              </p>
-              <p class="definicao__condicao">
-                <span class="i18n-pt">o quanto você lembra hoje</span
-                ><span class="i18n-en" hidden>how much you remember today</span>
-              </p>
-            </div>
-            <div class="definicao reveal">
-              <p class="definicao__codigo">Confidence</p>
-              <p class="definicao__texto">
-                <span class="i18n-pt">
-                  Quanta evidência sustenta a leitura: quantas respostas suas existem naquele
-                  assunto e há quanto tempo. Confiança baixa não vira diagnóstico ruim, vira “dados
-                  insuficientes”.
-                </span>
-                <span class="i18n-en" hidden>
-                  How much evidence backs the reading: how many answers of yours exist on that
-                  subject and how recent. Low confidence doesn't turn into a bad diagnosis, it turns
-                  into "insufficient data."
-                </span>
-              </p>
-              <p class="definicao__condicao">
-                <span class="i18n-pt">o quanto o motor pode afirmar</span
-                ><span class="i18n-en" hidden>how much the engine can claim</span>
-              </p>
-            </div>
-            <div class="definicao reveal">
-              <p class="definicao__codigo">Digital Student Twin</p>
-              <p class="definicao__texto">
-                <span class="i18n-pt">
-                  O Student Twin™, que é a sua identidade de conhecimento calculada pelo GLEX:
-                  mastery, retention e confidence de cada assunto, mais o estado da sua memória e
-                  seus hábitos de estudo, reunidos num retrato deste instante.
-                </span>
-                <span class="i18n-en" hidden>
-                  Your knowledge identity calculated by GLEX: mastery, retention, and confidence for
-                  every subject, plus the state of your memory and your study habits, gathered into
-                  a snapshot of this exact instant.
-                </span>
-              </p>
-              <p class="definicao__condicao">
-                <span class="i18n-pt">o retrato de quem você é estudando</span
-                ><span class="i18n-en" hidden>the picture of who you are as a student</span>
-              </p>
-            </div>
-            <div class="definicao reveal">
-              <p class="definicao__codigo">Bayesian Knowledge Tracing</p>
-              <p class="definicao__texto">
-                <span class="i18n-pt">
-                  O método clássico para estimar o que não dá para observar. Ele trata o domínio
-                  como um estado escondido e cada resposta como uma pista imperfeita, descontando a
-                  chance de chute e a chance de errar por desatenção.
-                </span>
-                <span class="i18n-en" hidden>
-                  The classic method for estimating what can't be observed. It treats mastery as a
-                  hidden state and each answer as an imperfect clue, discounting the chance of a
-                  guess and the chance of a careless mistake.
-                </span>
-              </p>
-              <p class="definicao__condicao">Corbett & Anderson, 1995</p>
-            </div>
-            <div class="definicao reveal">
-              <p class="definicao__codigo">FSRS</p>
-              <p class="definicao__texto">
-                <span class="i18n-pt">
-                  O algoritmo de repetição espaçada que agenda os seus flashcards. No GLEX ele faz
-                  um segundo trabalho: envelhecer a estimativa de domínio, para que aquilo que você
-                  aprendeu há meses não seja lido como conhecimento de hoje.
-                </span>
-                <span class="i18n-en" hidden>
-                  The spaced-repetition algorithm that schedules your flashcards. Inside GLEX it
-                  does a second job: aging the mastery estimate, so what you learned months ago
-                  isn't read as today's knowledge.
-                </span>
-              </p>
-              <p class="definicao__condicao">
-                <span class="i18n-pt">o mesmo algoritmo da sua revisão</span
-                ><span class="i18n-en" hidden>the same algorithm behind your review</span>
-              </p>
-            </div>
-            <div class="definicao reveal">
-              <p class="definicao__codigo">
-                <span class="i18n-pt">Estabilidade</span><span class="i18n-en" hidden>Stability</span>
-              </p>
-              <p class="definicao__texto">
-                <span class="i18n-pt">
-                  Quantos dias aquela memória aguenta antes de começar a cair sem reforço. Uma
-                  estabilidade de 9 dias e outra de 90 pedem planos de revisão completamente
-                  diferentes.
-                </span>
-                <span class="i18n-en" hidden>
-                  How many days that memory holds up before it starts fading without
-                  reinforcement. A stability of 9 days and one of 90 call for completely different
-                  review plans.
-                </span>
-              </p>
-              <p class="definicao__condicao">
-                <span class="i18n-pt">a duração da memória</span
-                ><span class="i18n-en" hidden>how long memory lasts</span>
-              </p>
-            </div>
-            <div class="definicao reveal">
-              <p class="definicao__codigo">
-                <span class="i18n-pt">Curva do esquecimento</span
-                ><span class="i18n-en" hidden>Forgetting curve</span>
-              </p>
-              <p class="definicao__texto">
-                <span class="i18n-pt">
-                  O jeito como a chance de lembrar cai com o tempo desde o último contato. É o que
-                  permite ao motor dizer “revise nos próximos 4 dias” em vez de só “revise”.
-                </span>
-                <span class="i18n-en" hidden>
-                  The way the chance of remembering drops with time since the last contact. It's
-                  what lets the engine say "review in the next 4 days" instead of just "review."
-                </span>
-              </p>
-              <p class="definicao__condicao">
-                <span class="i18n-pt">o que some enquanto você não estuda</span
-                ><span class="i18n-en" hidden>what fades while you're not studying</span>
-              </p>
-            </div>
-            <div class="definicao reveal">
-              <p class="definicao__codigo">
-                <span class="i18n-pt">Ganho esperado</span
-                ><span class="i18n-en" hidden>Expected gain</span>
-              </p>
-              <p class="definicao__texto">
-                <span class="i18n-pt">
-                  O quanto o motor projeta que você melhora estudando aquilo agora, somando
-                  urgência, margem, relevância e alavanca. É o critério que ordena o seu plano de
-                  estudo.
-                </span>
-                <span class="i18n-en" hidden>
-                  How much the engine projects you'll improve by studying that now, summing
-                  urgency, headroom, relevance, and leverage. It's the criterion that orders your
-                  study plan.
-                </span>
-              </p>
-              <p class="definicao__condicao">
-                <span class="i18n-pt">onde a próxima hora rende mais</span
-                ><span class="i18n-en" hidden>where the next hour pays off most</span>
-              </p>
-            </div>
-            <div class="definicao reveal">
-              <p class="definicao__codigo">
-                <span class="i18n-pt">Cobertura</span><span class="i18n-en" hidden>Coverage</span>
-              </p>
-              <p class="definicao__texto">
-                <span class="i18n-pt">
-                  A fatia da prova simulada sobre a qual existe evidência sua de verdade. Cobertura
-                  de 72% quer dizer que quase um terço da estimativa foi inferido do seu nível
-                  geral, e o motor diz isso em vez de esconder.
-                </span>
-                <span class="i18n-en" hidden>
-                  The slice of the simulated exam that has real evidence about you. 72% coverage
-                  means almost a third of the estimate was inferred from your general level, and
-                  the engine says so instead of hiding it.
-                </span>
-              </p>
-              <p class="definicao__condicao">
-                <span class="i18n-pt">o quanto da prova ele conhece de você</span
-                ><span class="i18n-en" hidden>how much of the exam it actually knows about you</span
-                >
-              </p>
-            </div>
-            <div class="definicao reveal">
-              <p class="definicao__codigo">
-                <span class="i18n-pt">Intervalo de confiança</span
-                ><span class="i18n-en" hidden>Confidence interval</span>
-              </p>
-              <p class="definicao__texto">
-                <span class="i18n-pt">
-                  A faixa em que o resultado deve cair, no lugar de um número exato. Uma previsão de
-                  68% é lida como promessa; “entre 61% e 75%” é lida como o que é, uma estimativa.
-                </span>
-                <span class="i18n-en" hidden>
-                  The range the result should fall in, instead of an exact number. A prediction of
-                  68% reads like a promise; "between 61% and 75%" reads as what it is, an estimate.
-                </span>
-              </p>
-              <p class="definicao__condicao">
-                <span class="i18n-pt">a honestidade da previsão</span
-                ><span class="i18n-en" hidden>the prediction's honesty</span>
-              </p>
-            </div>
-              </div>
-            </div>
-          </details>
-        </div>
-      </section>
-
-      <!-- ===================== FILOSOFIA ===================== -->
-      <section class="secao" aria-labelledby="titulo-filosofia">
-        <div class="shell">
-          <div class="cartao-profundidade filosofia reveal" data-brilho>
-            <div class="cartao-brilho-hover" aria-hidden="true"></div>
-            <p class="eyebrow eyebrow--marca">
-              <span class="i18n-pt">Filosofia</span><span class="i18n-en" hidden>Philosophy</span>
-            </p>
-            <h2 id="titulo-filosofia" class="texto-prata">
-              <span class="i18n-pt">Não otimizamos estatísticas.</span>
-              <span class="i18n-en" hidden>We don't optimize for statistics.</span>
-            </h2>
-            <p class="lead">
-              <span class="i18n-pt">
-                Plataformas tradicionais contam o que aconteceu. GLEX modela
-                <strong>o que você sabe agora, o que está esquecendo e o que tem mais chance de
-                melhorar o seu desempenho na prova</strong>. E nunca afirma mais do que os seus
-                dados sustentam.
-              </span>
-              <span class="i18n-en" hidden>
-                Traditional platforms count what happened. GLEX models
-                <strong>what you know now, what you're forgetting, and what has the best chance of
-                improving your exam performance</strong>. And it never claims more than your data
-                supports.
-              </span>
-            </p>
           </div>
         </div>
       </section>
@@ -4092,30 +1782,19 @@
             <p class="rodape__expansao">Gliamed Learning Experience Engine</p>
           </div>
 
-          <p class="rodape__nota">
-            <span class="i18n-pt">
-              <strong>GLEX é o motor de aprendizagem do Gliamed.</strong> Ele modela como cada
-              estudante aprende, gera as recomendações e personaliza a experiência de estudo em toda
-              a plataforma, no site e no aplicativo.
-            </span>
-            <span class="i18n-en" hidden>
-              <strong>GLEX is Gliamed's learning engine.</strong> It models how each student learns,
-              generates the recommendations, and personalizes the study experience across the whole
-              platform, on the website and in the app.
-            </span>
-          </p>
+          <p class="rodape__nota"><span class="i18n-pt"><strong>O GLEX acompanha o seu estudo no Lister</strong> e sugere o que estudar.</span><span class="i18n-en" hidden><strong>GLEX follows your studying on Lister</strong> and suggests what to study.</span></p>
         </div>
 
         <div class="rodape__base">
           <span>
-            <span class="i18n-pt">© <span id="ano">2026</span> Gliamed. Todos os direitos reservados.</span
+            <span class="i18n-pt">© <span id="ano">2026</span> Lister. Todos os direitos reservados.</span
             ><span class="i18n-en" hidden
-              >© <span id="ano-en">2026</span> Gliamed. All rights reserved.</span
+              >© <span id="ano-en">2026</span> Lister. All rights reserved.</span
             >
           </span>
-          <a class="link-discreto" href="https://glia.med.br/">
-            <span class="i18n-pt">Voltar para o Gliamed</span
-            ><span class="i18n-en" hidden>Back to Gliamed</span>
+          <a class="link-discreto" href="https://lister.glia.med.br/">
+            <span class="i18n-pt">Voltar para o Lister</span
+            ><span class="i18n-en" hidden>Back to Lister</span>
           </a>
         </div>
       </div>
@@ -4138,9 +1817,9 @@
         // depende de um dicionário externo nem de innerHTML montado em JS.
         var TITULO_PT = document.title
         var TITULO_EN =
-          "Powered by GLEX™ · Gliamed Learning Experience Engine — the engine behind every recommendation"
+          "Powered by GLEX™ · Gliamed Learning Experience Engine"
         var DESCRICAO_EN =
-          "GLEX is Gliamed's learning engine. It tracks what you master, calculates what you're forgetting, and picks what to study next — always with the reasoning on the table."
+          "GLEX follows your studying on Lister: what you know, what you're forgetting and what's worth studying now."
 
         function aplicarIdioma(idioma) {
           document.documentElement.setAttribute('data-lang', idioma)
